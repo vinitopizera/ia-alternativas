@@ -1,0 +1,95 @@
+{
+  "slug": "chatgpt",
+  "alvo": "ChatGPT",
+  "titulo": "Melhores Alternativas ao ChatGPT em 2026 (Grátis e Pagas)",
+  "descricao": "Cansado das limitações do ChatGPT? Veja as melhores alternativas de IA em 2026, comparando preços, pontos fortes e para quem cada uma serve.",
+  "intro": "O ChatGPT foi o responsável por popularizar os assistentes de IA, mas hoje está longe de ser o único — e em muitos casos, nem é o melhor. Dependendo do que você precisa fazer, outras ferramentas entregam resultados superiores, têm melhor suporte ao português ou simplesmente custam menos.",
+  "criterio": "Avaliamos por qualidade das respostas em português, raciocínio, contexto, preço e facilidade de uso. Os preços podem mudar — confirme sempre no site oficial.",
+  "tools": [
+    {
+      "nome": "Claude",
+      "emoji": "🤖",
+      "tags": ["Escrita", "Raciocínio", "Longo contexto"],
+      "nota": 9.4,
+      "preco_tier": 2,
+      "resumo": "O assistente de IA que mais se destaca em qualidade de escrita, raciocínio e contexto longo. Escreve em português com naturalidade excepcional e consegue processar documentos enormes.",
+      "ideal": "Quem precisa de escrita de alta qualidade, análise de documentos longos ou raciocínio complexo.",
+      "preco": "Plano grátis + pago a partir de ~US$20/mês",
+      "url": "https://claude.ai",
+      "afiliado": false,
+      "pros": ["Melhor escrita em português", "Processa textos muito longos", "Raciocínio sofisticado", "Menos alucinações"],
+      "cons": ["Sem acesso à internet no plano grátis", "Sem geração de imagens nativa"]
+    },
+    {
+      "nome": "Google Gemini",
+      "emoji": "💎",
+      "tags": ["Google", "Multimodal", "Pesquisa"],
+      "nota": 8.8,
+      "preco_tier": 2,
+      "resumo": "Integrado ao ecossistema Google, com acesso à pesquisa em tempo real e integração com Gmail, Drive e Docs. Ótimo para quem vive no Google.",
+      "ideal": "Usuários do Google Workspace que querem IA integrada às suas ferramentas.",
+      "preco": "Plano grátis + Gemini Advanced a partir de ~R$96/mês",
+      "url": "https://gemini.google.com",
+      "afiliado": false,
+      "pros": ["Integrado ao Google Workspace", "Acesso à web em tempo real", "Forte em multimodal"],
+      "cons": ["Respostas às vezes genéricas", "Privacidade vinculada ao Google"]
+    },
+    {
+      "nome": "Perplexity AI",
+      "emoji": "🔍",
+      "tags": ["Pesquisa", "Fontes citadas"],
+      "nota": 8.6,
+      "preco_tier": 2,
+      "resumo": "O melhor para pesquisa: toda resposta vem com fontes citadas e verificáveis. Ideal para quem precisa de informações atuais e confiáveis.",
+      "ideal": "Pesquisadores, estudantes e jornalistas que precisam de informações com fontes.",
+      "preco": "Plano grátis + pago a partir de ~US$20/mês",
+      "url": "https://www.perplexity.ai",
+      "afiliado": false,
+      "pros": ["Cita fontes em todas as respostas", "Informações atualizadas", "Excelente para pesquisa"],
+      "cons": ["Menos criativo que ChatGPT", "Focado em busca, não em criação"]
+    },
+    {
+      "nome": "Jasper AI",
+      "emoji": "✍️",
+      "tags": ["Marketing", "Empresas"],
+      "nota": 8.0,
+      "preco_tier": 4,
+      "resumo": "Voltado para equipes de marketing que precisam de brand voice consistente e produção de conteúdo em escala, com templates específicos para cada formato.",
+      "ideal": "Times de marketing de empresas que precisam de consistência e escala.",
+      "preco": "A partir de US$49/mês",
+      "url": "https://www.jasper.ai",
+      "afiliado": false,
+      "pros": ["Templates para marketing", "Brand voice consistente", "Bom para equipes"],
+      "cons": ["Muito caro", "Sem plano grátis", "Exagerado para uso individual"]
+    },
+    {
+      "nome": "Writesonic",
+      "emoji": "📝",
+      "tags": ["SEO", "Conteúdo", "Marketing"],
+      "nota": 8.5,
+      "preco_tier": 2,
+      "resumo": "Forte em geração de conteúdo para SEO e marketing digital. Plano grátis real e preço acessível tornam uma opção séria para criadores de conteúdo.",
+      "ideal": "Criadores de conteúdo e profissionais de marketing digital focados em SEO.",
+      "preco": "Plano grátis + pago a partir de ~US$16/mês",
+      "url": "https://writesonic.com",
+      "afiliado": true,
+      "pros": ["Ótimo para SEO", "Plano grátis generoso", "Preço acessível"],
+      "cons": ["Foco em conteúdo, não em chat", "Qualidade varia por formato"]
+    }
+  ],
+  "veredito": "O ChatGPT é excelente, mas não é mais o único nem necessariamente o melhor. Para escrita de qualidade em português, Claude supera. Para pesquisa com fontes, Perplexity é imbatível. Para quem vive no Google, Gemini faz mais sentido. E para conteúdo de marketing com SEO, Writesonic oferece mais recursos por menos dinheiro.",
+  "faq": [
+    {
+      "p": "Qual a melhor alternativa gratuita ao ChatGPT?",
+      "r": "Claude e Gemini têm planos gratuitos robustos. O Claude se destaca para escrita e raciocínio, enquanto o Gemini é melhor para pesquisa com informações atuais."
+    },
+    {
+      "p": "O Claude é melhor que o ChatGPT?",
+      "r": "Depende do uso. Para escrita criativa e em português, a maioria dos usuários prefere o Claude. Para código e uso geral, os dois são muito próximos."
+    },
+    {
+      "p": "Qual alternativa ao ChatGPT tem acesso à internet?",
+      "r": "Perplexity AI e Google Gemini têm acesso à internet por padrão. O ChatGPT e Claude também têm em planos pagos."
+    }
+  ]
+}

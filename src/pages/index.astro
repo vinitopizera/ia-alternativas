@@ -1,0 +1,93 @@
+---
+import Base from '../layouts/Base.astro';
+
+const arquivos = import.meta.glob('../data/alternativas/*.json', { eager: true });
+const paginas = Object.values(arquivos).map((m: any) => m.default);
+const totalTools = paginas.reduce((acc: number, p: any) => acc + (p.tools?.length ?? 0), 0);
+
+const siteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'IA Alternativas',
+  url: 'https://ia-alternativas.pages.dev',
+  description: 'Comparativos independentes de ferramentas de IA em português do Brasil.',
+  inLanguage: 'pt-BR',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: 'https://ia-alternativas.pages.dev/?q={search_term_string}',
+    'query-input': 'required name=search_term_string',
+  },
+};
+---
+<Base
+  title="IA Alternativas — Comparativos de Ferramentas de Inteligência Artificial"
+  description="Comparativos independentes de ferramentas de IA em português. Encontre a melhor alternativa para cada necessidade, com preços e prós e contras."
+  type="website"
+>
+  <script type="application/ld+json" set:html={JSON.stringify(siteSchema)} />
+
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-kicker reveal" data-delay="0">
+        <span>✦</span> Comparativos independentes · 100% em português
+      </div>
+      <h1 class="reveal" data-delay="0.08">
+        Encontre a ferramenta<br/>de IA certa para você
+      </h1>
+      <p class="lead reveal" data-delay="0.16">
+        Sem viés. Sem propaganda. Análises reais das melhores ferramentas de inteligência
+        artificial — com preços, prós e contras e para quem cada uma serve.
+      </p>
+    </div>
+
+    <!-- Trust signals -->
+    <div class="trust-bar reveal" data-delay="0.1">
+      <span class="trust-item"><span class="ti-icon">🔒</span> Sem cookies de rastreamento</span>
+      <span class="trust-item"><span class="ti-icon">⚖️</span> Análises independentes</span>
+      <span class="trust-item"><span class="ti-icon">🇧🇷</span> 100% em português</span>
+      <span class="trust-item"><span class="ti-icon">🔄</span> Atualizado em 2026</span>
+      <span class="trust-item"><span class="ti-icon">💰</span> Acesso gratuito</span>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-row reveal" data-delay="0.12">
+      <div class="stat">
+        <span class="stat-n" data-to={paginas.length} data-suffix="+">{paginas.length}+</span>
+        <div class="stat-l">Comparativos</div>
+      </div>
+      <div class="stat">
+        <span class="stat-n" data-to={totalTools} data-suffix="+">{totalTools}+</span>
+        <div class="stat-l">Ferramentas analisadas</div>
+      </div>
+      <div class="stat">
+        <span class="stat-n">PT-BR</span>
+        <div class="stat-l">Idioma principal</div>
+      </div>
+      <div class="stat">
+        <span class="stat-n">Grátis</span>
+        <div class="stat-l">Acesso livre</div>
+      </div>
+    </div>
+
+    <p class="section-label reveal">Todos os comparativos ({paginas.length})</p>
+    <div class="index-grid">
+      {paginas.map((p: any, i: number) => (
+        <a href={`/alternativas/${p.slug}`} class="idx-card reveal" data-delay={0.04 * i}>
+          <div class="idx-card-body">
+            <div class="idx-card-title">{p.titulo}</div>
+            <div class="idx-card-desc">{p.descricao}</div>
+          </div>
+          <span class="idx-arrow">→</span>
+        </a>
+      ))}
+    </div>
+
+    <!-- Bottom trust -->
+    <div class="bottom-trust reveal" style="margin-top: 56px; text-align: center;">
+      <p style="color: var(--dim); font-size: .82rem; line-height: 1.8;">
+        O IA Alternativas é um projeto independente. Não somos pagos por nenhuma das ferramentas que avaliamos.<br/>
+        Alguns links são de afiliados — identificados com badge verde. Leia nossa <a href="/sobre">metodologia</a> e <a href="/privacidade">política de privacidade</a>.
+      </p>
+    </div>
+  </div>
+</Base>

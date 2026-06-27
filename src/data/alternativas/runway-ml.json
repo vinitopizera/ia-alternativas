@@ -1,0 +1,113 @@
+{
+  "slug": "runway-ml",
+  "alvo": "Runway ML",
+  "titulo": "6 Melhores Alternativas ao Runway ML em 2026 (Geração de Vídeo com IA)",
+  "descricao": "O Runway ML ficou caro ou tem limitações? Veja as melhores alternativas de geração e edição de vídeo com IA em 2026, com preços e para quem cada uma serve.",
+  "intro": "O Runway ML foi pioneiro na geração de vídeo com IA, mas o custo por segundo de vídeo pesa rápido — e em 2026 surgiram concorrentes com qualidade impressionante a preços menores. Se você cria vídeos com IA ou precisa de ferramentas de edição assistida, estas são as melhores alternativas.",
+  "criterio": "Avaliamos por qualidade do vídeo gerado, duração máxima, preço por segundo, facilidade de uso e recursos de edição. Preços mudam — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Kling AI",
+      "emoji": "🎬",
+      "tags": ["Qualidade cinema", "Movimentos naturais"],
+      "nota": 9.2,
+      "preco_tier": 2,
+      "resumo": "Desenvolvido pela Kuaishou (China), o Kling AI gerou buzz em 2024/25 por produzir vídeos com movimentos físicos extremamente realistas. Qualidade cinematográfica que rivaliza com o melhor do Runway.",
+      "ideal": "Criadores que precisam de vídeos gerados por IA com movimentos naturais e qualidade de cinema.",
+      "preco": "Plano grátis com créditos + pago a partir de ~US$10/mês",
+      "url": "https://klingai.com",
+      "afiliado": false,
+      "pros": ["Movimentos físicos ultra-realistas", "Plano grátis com créditos diários", "Qualidade cinematográfica"],
+      "cons": ["Serviço chinês (latência pode variar)", "Menos recursos de edição que Runway"]
+    },
+    {
+      "nome": "Pika Labs",
+      "emoji": "⚡",
+      "tags": ["Fácil de usar", "Redes sociais"],
+      "nota": 8.8,
+      "preco_tier": 2,
+      "resumo": "Interface extremamente simples — você cola uma imagem ou texto e recebe um vídeo em segundos. Ótimo para conteúdo de redes sociais, memes animados e vídeos curtos.",
+      "ideal": "Criadores de conteúdo para TikTok, Instagram e YouTube Shorts que querem vídeos rápidos.",
+      "preco": "Plano grátis + pago a partir de US$8/mês",
+      "url": "https://pika.art",
+      "afiliado": false,
+      "pros": ["Interface mais simples do mercado", "Plano grátis generoso", "Ótimo para conteúdo curto"],
+      "cons": ["Menos controle criativo que Runway", "Vídeos curtos (até ~5s no grátis)"]
+    },
+    {
+      "nome": "Sora (OpenAI)",
+      "emoji": "🌀",
+      "tags": ["Alta qualidade", "Vídeos longos"],
+      "nota": 9.0,
+      "preco_tier": 3,
+      "resumo": "O gerador de vídeo da OpenAI, com capacidade de criar vídeos de até 1 minuto com qualidade impressionante e compreensão do mundo físico. Disponível no plano ChatGPT Pro.",
+      "ideal": "Quem já paga ChatGPT Pro e quer a mais alta qualidade em geração de vídeo.",
+      "preco": "Incluso no ChatGPT Pro (US$200/mês)",
+      "url": "https://sora.com",
+      "afiliado": false,
+      "pros": ["Qualidade de vídeo excepcional", "Vídeos longos (até 1 min)", "Entende física do mundo real"],
+      "cons": ["Muito caro (US$200/mês)", "Créditos limitados mesmo no Pro"]
+    },
+    {
+      "nome": "Descript",
+      "emoji": "✂️",
+      "tags": ["Edição por texto", "Podcasts", "Vídeos"],
+      "nota": 8.7,
+      "preco_tier": 2,
+      "resumo": "Abordagem diferente: em vez de gerar vídeo do zero, o Descript edita vídeos existentes através de texto — você edita a transcrição e o vídeo é cortado automaticamente. Revolucionário para podcasts.",
+      "ideal": "Podcasters e YouTubers que querem editar vídeo editando texto, sem aprender edição tradicional.",
+      "preco": "Plano grátis + pago a partir de US$24/mês",
+      "url": "https://www.descript.com",
+      "afiliado": false,
+      "pros": ["Edição por texto (revolucionário)", "Remove vícios de linguagem automaticamente", "Clone de voz incluído"],
+      "cons": ["Não gera vídeo do zero", "Curva de aprendizado inicial"]
+    },
+    {
+      "nome": "Luma Dream Machine",
+      "emoji": "💫",
+      "tags": ["Realismo", "Câmera em movimento"],
+      "nota": 8.6,
+      "preco_tier": 2,
+      "resumo": "Especializado em vídeos com câmera em movimento realista — zooms, pans e rotações que parecem filmados de verdade. Plano grátis com 30 gerações por mês.",
+      "ideal": "Criadores que precisam de planos de câmera cinematográficos em vídeos gerados por IA.",
+      "preco": "Plano grátis (30 gerações/mês) + pago a partir de US$29,99/mês",
+      "url": "https://lumalabs.ai/dream-machine",
+      "afiliado": false,
+      "pros": ["Movimentos de câmera realistas", "30 gerações grátis por mês", "Alta fidelidade visual"],
+      "cons": ["Plano pago caro", "Vídeos curtos (até 5s)"]
+    },
+    {
+      "nome": "Canva (geração de vídeo)",
+      "emoji": "🖼️",
+      "tags": ["Fácil", "Redes sociais", "Tudo em um"],
+      "nota": 7.8,
+      "preco_tier": 3,
+      "resumo": "O Canva integrou geração de vídeo por IA dentro da sua plataforma de design. Para quem já usa Canva e quer adicionar vídeos gerados por IA aos seus projetos sem sair da plataforma.",
+      "ideal": "Usuários do Canva Pro que querem gerar vídeos curtos para posts sem aprender nova ferramenta.",
+      "preco": "Incluso no Canva Pro (R$54/mês)",
+      "url": "https://www.canva.com",
+      "afiliado": false,
+      "pros": ["Integrado ao design do Canva", "Sem nova ferramenta para aprender", "Fácil para iniciantes"],
+      "cons": ["Qualidade inferior aos especializados", "Vídeos muito curtos", "Limitado fora do Canva"]
+    }
+  ],
+  "veredito": "Para qualidade máxima com preço razoável, Kling AI surpreende e tem plano grátis real. Pika Labs é a escolha para quem quer simplicidade e conteúdo rápido para redes sociais. E se você cria podcasts ou YouTube, o Descript muda completamente a forma como você edita — editar texto é muito mais rápido que editar timeline.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao Runway ML?",
+      "r": "Sim. Kling AI oferece créditos gratuitos diários e Pika Labs tem plano grátis com gerações mensais. Luma Dream Machine dá 30 gerações grátis por mês."
+    },
+    {
+      "p": "Qual alternativa ao Runway ML tem melhor qualidade de vídeo?",
+      "r": "Para qualidade geral, Kling AI e Sora (OpenAI) são os destaques. Sora tem qualidade superior, mas custa US$200/mês. Kling AI oferece qualidade cinematográfica a preço muito menor."
+    },
+    {
+      "p": "O Descript é uma alternativa ao Runway ML?",
+      "r": "São ferramentas diferentes: Runway ML gera vídeo do zero, Descript edita vídeos existentes por texto. Para quem grava e edita conteúdo próprio, Descript é mais útil."
+    },
+    {
+      "p": "Qual alternativa ao Runway ML é melhor para TikTok e Reels?",
+      "r": "Pika Labs é a mais rápida e simples para criar vídeos curtos de redes sociais. Kling AI entrega mais qualidade se você tiver mais paciência no processo."
+    }
+  ]
+}

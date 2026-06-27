@@ -1,0 +1,81 @@
+{
+  "slug": "notion-ai",
+  "alvo": "Notion AI",
+  "titulo": "Melhores Alternativas ao Notion AI em 2026 (Produtividade)",
+  "descricao": "Procurando uma alternativa ao Notion AI? Veja as melhores ferramentas de IA para notas, organização e produtividade em 2026, com preços e prós e contras.",
+  "intro": "O Notion AI é prático para quem já vive dentro do Notion, mas nem todo mundo quer pagar o adicional — ou prefere uma ferramenta que faça mais. Se você busca organizar notas, resumir documentos e escrever com IA, estas são as melhores alternativas ao Notion AI em 2026.",
+  "criterio": "Avaliamos cada ferramenta por recursos de organização, qualidade da IA em português, preço e para quem cada uma serve melhor. Preços mudam — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Obsidian + plugins de IA",
+      "emoji": "💎",
+      "tags": ["Notas", "Local e privado"],
+      "nota": 8.8,
+      "preco_tier": 1,
+      "resumo": "Aplicativo de notas gratuito e local, com plugins de IA que adicionam resumo e escrita assistida. Seus dados ficam no seu computador.",
+      "ideal": "Quem prioriza privacidade e quer um sistema de notas gratuito e flexível.",
+      "preco": "Grátis (plugins de IA podem usar sua própria chave de API)",
+      "url": "https://obsidian.md",
+      "afiliado": false,
+      "pros": ["Totalmente gratuito", "Dados ficam no seu PC", "Altamente personalizável", "Sem assinatura"],
+      "cons": ["Curva de aprendizado alta", "Plugins de IA exigem chave de API", "Interface técnica"]
+    },
+    {
+      "nome": "Mem",
+      "emoji": "🧠",
+      "tags": ["Notas com IA", "Organização automática"],
+      "nota": 8.2,
+      "preco_tier": 2,
+      "resumo": "App de notas que se organiza sozinho com IA, conectando ideias automaticamente sem você criar pastas.",
+      "ideal": "Quem odeia organizar manualmente e quer que a IA cuide disso.",
+      "preco": "Plano grátis + pago a partir de ~US$10/mês",
+      "url": "https://get.mem.ai",
+      "afiliado": false,
+      "pros": ["Organização automática com IA", "Conecta ideias relacionadas", "Interface limpa"],
+      "cons": ["Plano grátis limitado", "Menos maduro que Notion", "Poucos recursos de colaboração"]
+    },
+    {
+      "nome": "Claude",
+      "emoji": "🤖",
+      "tags": ["Resumo", "Documentos longos"],
+      "nota": 9.0,
+      "preco_tier": 2,
+      "resumo": "Excelente para resumir documentos, reorganizar anotações e escrever. Lida com textos muito longos e escreve bem em português.",
+      "ideal": "Quem quer um assistente forte para processar e resumir conteúdo.",
+      "preco": "Plano grátis + pago a partir de ~US$20/mês",
+      "url": "https://claude.ai",
+      "afiliado": false,
+      "pros": ["Melhor IA para resumos", "Processa documentos enormes", "Português excelente"],
+      "cons": ["Não é um app de notas", "Não organiza arquivos", "Sem sincronização de notas"]
+    },
+    {
+      "nome": "Google Gemini (no Workspace)",
+      "emoji": "💡",
+      "tags": ["Ecossistema Google", "Docs"],
+      "nota": 8.4,
+      "preco_tier": 2,
+      "resumo": "Se você usa Google Docs e Drive, o Gemini adiciona IA direto onde você já trabalha, sem migrar de ferramenta.",
+      "ideal": "Quem já organiza tudo no Google e não quer trocar de app.",
+      "preco": "Parte dos planos pagos do Google Workspace / Gemini",
+      "url": "https://gemini.google.com",
+      "afiliado": false,
+      "pros": ["Integrado ao Google Docs e Drive", "Sem nova ferramenta para aprender", "Resumo de e-mails no Gmail"],
+      "cons": ["Requer assinatura Google", "Não substitui um app de notas dedicado"]
+    }
+  ],
+  "veredito": "Se o que te incomoda é pagar o adicional do Notion AI, Obsidian com plugins é a saída gratuita e privada. Para organização automática, Mem. Mas se você quer uma IA forte para resumir e escrever — independente de onde guarda suas notas — Claude entrega mais. E quem vive no Google deve simplesmente ativar o Gemini.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao Notion AI?",
+      "r": "Sim. O Obsidian é gratuito e, com plugins de IA, cobre resumo e escrita assistida mantendo seus dados no seu computador."
+    },
+    {
+      "p": "Qual a melhor alternativa ao Notion AI para resumir documentos?",
+      "r": "Claude se destaca para resumir e processar textos longos, com boa qualidade em português."
+    },
+    {
+      "p": "Preciso sair do Notion para usar essas alternativas?",
+      "r": "Não necessariamente. Você pode manter o Notion para organização e usar uma IA externa como Claude ou Gemini só para escrever e resumir."
+    }
+  ]
+}

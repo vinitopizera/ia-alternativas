@@ -1,0 +1,113 @@
+{
+  "slug": "midjourney",
+  "alvo": "Midjourney",
+  "titulo": "7 Melhores Alternativas ao Midjourney em 2026 (Algumas Grátis)",
+  "descricao": "O Midjourney não tem mais plano gratuito? Veja as melhores alternativas de geração de imagem com IA em 2026, incluindo opções grátis com qualidade profissional.",
+  "intro": "O Midjourney é líder em qualidade artística, mas exige assinatura paga e funciona só pelo Discord — o que afasta muita gente. Em 2026, existem alternativas que geram imagens incríveis, têm interface própria e algumas ainda oferecem créditos gratuitos todo mês.",
+  "criterio": "Avaliamos por qualidade das imagens, facilidade de uso, opções gratuitas, velocidade e recursos extras como edição e variações. Preços podem mudar — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Adobe Firefly",
+      "emoji": "🔥",
+      "tags": ["Uso comercial seguro", "Photoshop"],
+      "nota": 9.0,
+      "preco_tier": 2,
+      "resumo": "Gerador de imagens da Adobe treinado em conteúdo licenciado — seguro para uso comercial sem preocupação com direitos autorais. Integrado ao Photoshop e Illustrator. Tem créditos gratuitos mensais.",
+      "ideal": "Designers e criadores que precisam de imagens para uso comercial sem riscos legais.",
+      "preco": "Créditos gratuitos mensais + planos pagos do Adobe Creative Cloud",
+      "url": "https://firefly.adobe.com",
+      "afiliado": false,
+      "pros": ["100% seguro para uso comercial", "Integrado ao Photoshop", "Créditos grátis mensais"],
+      "cons": ["Qualidade artística menor que Midjourney", "Integração profunda requer Adobe CC"]
+    },
+    {
+      "nome": "DALL-E 3 (via ChatGPT)",
+      "emoji": "🎨",
+      "tags": ["Fácil de usar", "Texto em imagens"],
+      "nota": 8.8,
+      "preco_tier": 2,
+      "resumo": "Acessível direto pelo ChatGPT com linguagem natural. Segue instruções complexas melhor que a maioria e gera imagens com texto legível — ponto fraco histórico de outros geradores.",
+      "ideal": "Quem já usa ChatGPT e quer gerar imagens sem aprender outra plataforma.",
+      "preco": "Incluso no ChatGPT Plus (US$20/mês)",
+      "url": "https://chat.openai.com",
+      "afiliado": false,
+      "pros": ["Texto legível dentro das imagens", "Fácil via linguagem natural", "Integrado ao ChatGPT"],
+      "cons": ["Requer ChatGPT Plus pago", "Estilo menos artístico que Midjourney"]
+    },
+    {
+      "nome": "Ideogram",
+      "emoji": "💬",
+      "tags": ["Texto em imagens", "Plano grátis"],
+      "nota": 8.9,
+      "preco_tier": 1,
+      "resumo": "Destaque absoluto para gerar imagens com texto legível e bem posicionado — algo que o Midjourney ainda faz mal. Tem plano gratuito com 10 imagens/dia.",
+      "ideal": "Quem cria posts, thumbnails e materiais que precisam de texto dentro da imagem.",
+      "preco": "Plano grátis (10 imagens/dia) + pago a partir de US$8/mês",
+      "url": "https://ideogram.ai",
+      "afiliado": false,
+      "pros": ["Melhor para texto dentro de imagens", "Plano grátis generoso", "Preço baixo"],
+      "cons": ["Menos estilos artísticos que Midjourney", "Comunidade menor"]
+    },
+    {
+      "nome": "Leonardo.Ai",
+      "emoji": "🦁",
+      "tags": ["Plano grátis", "Personagens consistentes"],
+      "nota": 8.7,
+      "preco_tier": 2,
+      "resumo": "Plataforma com 150 tokens gratuitos por dia, ótima para ilustrações, concept art e personagens. Tem modelos especializados em diferentes estilos artísticos.",
+      "ideal": "Criadores de conteúdo e artistas que querem explorar estilos variados sem pagar.",
+      "preco": "Plano grátis generoso + pago a partir de US$12/mês",
+      "url": "https://leonardo.ai",
+      "afiliado": false,
+      "pros": ["150 tokens grátis por dia", "Modelos especializados por estilo", "Personagens consistentes"],
+      "cons": ["Interface complexa para iniciantes", "Tokens gratuitos esgotam rápido com uso intenso"]
+    },
+    {
+      "nome": "Stable Diffusion",
+      "emoji": "⚙️",
+      "tags": ["Open source", "Controle total"],
+      "nota": 8.3,
+      "preco_tier": 1,
+      "resumo": "Modelo open source que pode rodar localmente ou via API. Controle máximo sobre o resultado, mas exige mais conhecimento técnico. Gratuito para rodar no próprio computador.",
+      "ideal": "Devs e entusiastas que querem controle total e não querem pagar mensalidade.",
+      "preco": "Grátis (local) ou créditos na API Stability AI",
+      "url": "https://stability.ai",
+      "afiliado": false,
+      "pros": ["Totalmente gratuito rodando local", "Controle máximo", "Sem limites de uso"],
+      "cons": ["Exige GPU potente", "Curva de aprendizado técnica alta"]
+    },
+    {
+      "nome": "Canva (com IA)",
+      "emoji": "🖼️",
+      "tags": ["Fácil", "Design completo"],
+      "nota": 8.1,
+      "preco_tier": 3,
+      "resumo": "O Canva integrou geração de imagens com IA dentro da plataforma de design. Para quem já usa Canva para criar posts e apresentações, gerar imagens diretamente lá é o caminho mais prático.",
+      "ideal": "Quem usa Canva para design e quer gerar imagens sem sair da plataforma.",
+      "preco": "Incluso no Canva Pro (R$54/mês) ou com créditos no plano grátis",
+      "url": "https://www.canva.com",
+      "afiliado": false,
+      "pros": ["Integrado ao design do Canva", "Fácil para iniciantes", "Tudo em um lugar"],
+      "cons": ["Qualidade artística inferior", "Limitado fora do Canva", "Depende do Canva Pro"]
+    }
+  ],
+  "veredito": "Se o motivo de sair do Midjourney é o preço, Leonardo.Ai e Ideogram têm planos gratuitos reais e qualidade próxima. Para uso comercial seguro, Adobe Firefly é a escolha certa. E para quem precisa de texto legível dentro das imagens — coisa que o Midjourney ainda erra — o Ideogram lidera com folga.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao Midjourney?",
+      "r": "Sim. Leonardo.Ai oferece 150 tokens gratuitos por dia e o Ideogram dá 10 imagens gratuitas diárias, ambos sem precisar de cartão de crédito."
+    },
+    {
+      "p": "Qual alternativa ao Midjourney tem melhor qualidade de imagem?",
+      "r": "Para qualidade artística geral, Adobe Firefly e DALL-E 3 chegam perto do Midjourney. Para estilos específicos, Leonardo.Ai com modelos especializados pode superar."
+    },
+    {
+      "p": "O Midjourney ainda funciona pelo Discord em 2026?",
+      "r": "Sim, o Midjourney ainda usa Discord como interface principal. Se isso te incomoda, Leonardo.Ai e Ideogram têm interfaces web próprias muito mais intuitivas."
+    },
+    {
+      "p": "Qual alternativa ao Midjourney é melhor para criar conteúdo para redes sociais?",
+      "r": "O Ideogram se destaca para posts com texto, o Canva integra geração de imagens ao design, e o Leonardo.Ai é ótimo para ilustrações e thumbnails de YouTube."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "github-copilot",
+  "alvo": "GitHub Copilot",
+  "titulo": "6 Melhores Alternativas ao GitHub Copilot em 2026 (Algumas Grátis)",
+  "descricao": "O GitHub Copilot ficou caro ou não atende suas necessidades? Veja as melhores alternativas de IA para programação em 2026, incluindo opções gratuitas.",
+  "intro": "O GitHub Copilot foi o pioneiro em IA para código, mas hoje o mercado está cheio de alternativas — algumas gratuitas, outras mais rápidas ou com recursos que o Copilot ainda não tem. Se você programa e quer ajuda da IA no seu editor, estas são as melhores opções em 2026.",
+  "criterio": "Avaliamos por qualidade das sugestões de código, suporte a linguagens, integração com editores, chat de IA, preço e plano gratuito. Preços mudam — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Cursor",
+      "emoji": "⚡",
+      "tags": ["Editor IA nativo", "Chat com código", "Agente"],
+      "nota": 9.5,
+      "preco_tier": 2,
+      "resumo": "O editor de código com IA mais avançado do mercado em 2026. Vai além de completar código — você descreve o que quer em português e o Cursor escreve, refatora ou corrige arquivos inteiros. Baseado no VS Code.",
+      "ideal": "Desenvolvedores que querem o máximo de produtividade com IA integrada ao editor.",
+      "preco": "Plano grátis generoso + Pro a partir de US$20/mês",
+      "url": "https://cursor.com",
+      "afiliado": false,
+      "pros": ["IA mais avançada para código", "Entende projetos inteiros", "Chat com contexto do codebase", "Baseado no VS Code (familiar)"],
+      "cons": ["Requer mudar de editor", "Plano grátis tem limites mensais"]
+    },
+    {
+      "nome": "Codeium",
+      "emoji": "🆓",
+      "tags": ["Gratuito", "VS Code", "JetBrains"],
+      "nota": 8.8,
+      "preco_tier": 1,
+      "resumo": "A melhor alternativa gratuita ao GitHub Copilot. Completar código, chat de IA e busca no codebase — tudo grátis para uso individual. Funciona no VS Code, JetBrains, Vim e mais.",
+      "ideal": "Desenvolvedores que querem IA para código sem pagar nada, com qualidade próxima ao Copilot.",
+      "preco": "Totalmente grátis para uso individual",
+      "url": "https://codeium.com",
+      "afiliado": false,
+      "pros": ["100% gratuito para devs", "Funciona em 40+ editores", "Chat de IA incluído", "Sem limite de completions"],
+      "cons": ["Menor qualidade que Copilot em casos complexos", "Empresa menor, menos histórico"]
+    },
+    {
+      "nome": "Tabnine",
+      "emoji": "🛡️",
+      "tags": ["Privacidade", "Equipes", "On-premise"],
+      "nota": 8.4,
+      "preco_tier": 2,
+      "resumo": "Focado em privacidade e conformidade corporativa: pode rodar localmente ou em ambiente privado, sem seu código sair da empresa. Boa escolha para times em setores regulados.",
+      "ideal": "Empresas e devs que precisam garantir que o código não vai para servidores externos.",
+      "preco": "Plano grátis limitado + Pro a partir de US$9/mês",
+      "url": "https://www.tabnine.com",
+      "afiliado": false,
+      "pros": ["Pode rodar localmente", "Foco em privacidade", "Conformidade GDPR/SOC2", "Plano para times"],
+      "cons": ["Qualidade de sugestões abaixo do Copilot", "Interface mais básica"]
+    },
+    {
+      "nome": "Amazon CodeWhisperer",
+      "emoji": "☁️",
+      "tags": ["AWS", "Gratuito", "Segurança"],
+      "nota": 8.3,
+      "preco_tier": 1,
+      "resumo": "A ferramenta de código com IA da Amazon, com plano gratuito generoso e integração nativa com AWS. Tem scanner de segurança embutido que detecta vulnerabilidades em tempo real.",
+      "ideal": "Devs que trabalham com AWS e querem IA para código grátis com foco em segurança.",
+      "preco": "Gratuito para uso individual + pago via AWS para empresas",
+      "url": "https://aws.amazon.com/codewhisperer",
+      "afiliado": false,
+      "pros": ["Gratuito para devs individuais", "Scanner de segurança embutido", "Integração nativa com AWS", "Bom para Python e Java"],
+      "cons": ["Melhor para ecossistema AWS", "Menos abrangente que Copilot em outras stacks"]
+    },
+    {
+      "nome": "Supermaven",
+      "emoji": "🚀",
+      "tags": ["Velocidade", "Contexto longo"],
+      "nota": 8.6,
+      "preco_tier": 2,
+      "resumo": "Criado por ex-desenvolvedor do Copilot, o Supermaven usa um modelo proprietário ultra-rápido com janela de contexto de 1 milhão de tokens — o que permite entender bases de código enormes.",
+      "ideal": "Devs que trabalham em projetos grandes e precisam de completions rápidas com contexto amplo.",
+      "preco": "Plano grátis + Pro a partir de US$10/mês",
+      "url": "https://supermaven.com",
+      "afiliado": false,
+      "pros": ["Latência mais baixa do mercado", "Contexto de 1M tokens", "Plano grátis disponível"],
+      "cons": ["Empresa nova, menor ecossistema", "Sem chat de IA integrado"]
+    },
+    {
+      "nome": "Continue (open source)",
+      "emoji": "🔓",
+      "tags": ["Open source", "Modelos locais", "Gratuito"],
+      "nota": 8.0,
+      "preco_tier": 1,
+      "resumo": "Plugin open source para VS Code e JetBrains que permite usar qualquer modelo de IA — Claude, GPT-4, Llama local — como copiloto de código. Total controle sobre qual modelo usar.",
+      "ideal": "Devs avançados que querem controle total sobre o modelo de IA e preferem open source.",
+      "preco": "100% gratuito e open source",
+      "url": "https://continue.dev",
+      "afiliado": false,
+      "pros": ["Open source e gratuito", "Usa qualquer modelo (Claude, GPT, Llama)", "Funciona com modelos locais", "Privacidade total"],
+      "cons": ["Configuração mais complexa", "Qualidade depende do modelo escolhido", "Requer mais setup inicial"]
+    }
+  ],
+  "veredito": "Se você quer a melhor experiência de IA para código em 2026, Cursor é o caminho — vai além do Copilot em tudo. Para quem não quer pagar nada, Codeium é gratuito e surpreendentemente bom. Equipes em setores regulados devem olhar Tabnine. E quem trabalha com AWS tem no CodeWhisperer uma opção gratuita com bônus de segurança.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao GitHub Copilot?",
+      "r": "Sim. Codeium é totalmente gratuito para devs individuais e oferece qualidade próxima ao Copilot. Amazon CodeWhisperer também é gratuito para uso individual."
+    },
+    {
+      "p": "O Cursor é melhor que o GitHub Copilot?",
+      "r": "Para a maioria dos casos de uso em 2026, sim. O Cursor entende o projeto inteiro, aceita instruções em linguagem natural e pode modificar múltiplos arquivos de uma vez — o Copilot ainda foca em completar linhas."
+    },
+    {
+      "p": "Qual alternativa ao Copilot funciona no VS Code?",
+      "r": "Codeium, Tabnine, Amazon CodeWhisperer e Continue funcionam como extensões no VS Code. O Cursor é baseado no VS Code e importa suas configurações e extensões."
+    },
+    {
+      "p": "Qual alternativa ao GitHub Copilot é melhor para privacidade?",
+      "r": "Tabnine permite rodar localmente sem enviar código para servidores externos. Continue com modelos locais (Llama, Mistral) também garante privacidade total."
+    }
+  ]
+}

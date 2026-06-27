@@ -1,0 +1,99 @@
+{
+  "slug": "grammarly",
+  "alvo": "Grammarly",
+  "titulo": "6 Melhores Alternativas ao Grammarly em 2026 (Inclusive Grátis)",
+  "descricao": "O Grammarly ficou caro para você? Veja as melhores alternativas de revisão de texto com IA em 2026, incluindo opções gratuitas que funcionam em português.",
+  "intro": "O Grammarly é referência em revisão de texto em inglês, mas para quem escreve em português o suporte ainda é limitado — e o plano Premium custa caro. Em 2026, existem alternativas que revisam, reescrevem e melhoram textos em português com qualidade equivalente ou superior.",
+  "criterio": "Avaliamos por qualidade em português, recursos de reescrita, integrações com navegador/Word, preço e facilidade. Preços podem mudar — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "LanguageTool",
+      "emoji": "📖",
+      "tags": ["Português nativo", "Extensão de navegador"],
+      "nota": 9.1,
+      "preco_tier": 1,
+      "resumo": "A melhor alternativa ao Grammarly para quem escreve em português. Corrige gramática, pontuação e estilo com regras específicas para PT-BR e PT-PT. Tem extensão para Chrome, Word e LibreOffice.",
+      "ideal": "Quem precisa de revisão de texto de qualidade em português, com extensão para o navegador.",
+      "preco": "Plano grátis robusto + Premium a partir de ~US$5/mês",
+      "url": "https://languagetool.org",
+      "afiliado": false,
+      "pros": ["Suporte nativo a PT-BR", "Extensão para Chrome e Word", "Plano grátis generoso", "Preço baixo"],
+      "cons": ["Interface menos polida que Grammarly", "Sugestões de estilo menores em PT"]
+    },
+    {
+      "nome": "Writesonic",
+      "emoji": "✍️",
+      "tags": ["Reescrita", "IA generativa"],
+      "nota": 8.6,
+      "preco_tier": 2,
+      "resumo": "Além de gerar texto, o Writesonic reescreve e melhora parágrafos inteiros com IA. Útil para quem quer não só corrigir erros mas reformular e melhorar o texto.",
+      "ideal": "Quem quer melhorar a qualidade do texto além da correção gramatical.",
+      "preco": "Plano grátis + pago a partir de ~US$16/mês",
+      "url": "https://writesonic.com",
+      "afiliado": true,
+      "pros": ["Reescreve parágrafos inteiros", "Melhora tom e clareza", "Plano grátis"],
+      "cons": ["Não é um corretor gramatical tradicional", "Requer revisão do output"]
+    },
+    {
+      "nome": "Claude",
+      "emoji": "🤖",
+      "tags": ["Revisão avançada", "Tom e estilo"],
+      "nota": 9.0,
+      "preco_tier": 2,
+      "resumo": "Revisa, corrige e sugere melhorias de estilo em português com explicações. Ótimo para textos longos, e-mails profissionais e conteúdo que precisa de cuidado com o tom.",
+      "ideal": "Quem quer revisão profunda com explicações, não apenas sublinhados vermelhos.",
+      "preco": "Plano grátis + pago a partir de ~US$20/mês",
+      "url": "https://claude.ai",
+      "afiliado": false,
+      "pros": ["Explica cada correção", "Ajusta tom e formalidade", "Português excelente"],
+      "cons": ["Não integra ao navegador", "Precisa copiar e colar o texto"]
+    },
+    {
+      "nome": "Hemingway Editor",
+      "emoji": "✒️",
+      "tags": ["Clareza", "Legibilidade"],
+      "nota": 7.5,
+      "preco_tier": 1,
+      "resumo": "Destaca frases longas, voz passiva e palavras desnecessárias. Focado em tornar o texto mais direto e fácil de ler. Funciona parcialmente em português.",
+      "ideal": "Escritores e jornalistas que querem textos mais diretos e sem enrolação.",
+      "preco": "Versão web gratuita + app desktop US$19,99 (pagamento único)",
+      "url": "https://hemingwayapp.com",
+      "afiliado": false,
+      "pros": ["Visual intuitivo", "Pagamento único (sem assinatura)", "Excelente para clareza"],
+      "cons": ["Otimizado para inglês", "Sem extensão de navegador", "Recursos limitados em PT"]
+    },
+    {
+      "nome": "Microsoft Editor",
+      "emoji": "🖊️",
+      "tags": ["Integrado ao Word", "Gratuito"],
+      "nota": 8.0,
+      "preco_tier": 1,
+      "resumo": "Integrado ao Word e ao Microsoft 365, corrige gramática em português e sugere melhorias de clareza. Gratuito para quem já usa o pacote Office.",
+      "ideal": "Quem já usa Word ou Outlook e não quer instalar mais nada.",
+      "preco": "Grátis (incluso no Microsoft 365)",
+      "url": "https://www.microsoft.com/pt-br/microsoft-365/microsoft-editor",
+      "afiliado": false,
+      "pros": ["Grátis com Microsoft 365", "Integrado ao Word e Outlook", "Suporte a PT-BR"],
+      "cons": ["Limitado fora do ecossistema Microsoft", "Menos avançado que Grammarly"]
+    }
+  ],
+  "veredito": "Para revisão de português, o LanguageTool é a escolha óbvia — suporte nativo a PT-BR, extensão para tudo e plano grátis generoso. Se você quer ir além da correção e melhorar o estilo e clareza do texto, Claude faz isso em conversa. E quem já vive no ecossistema Microsoft nem precisa sair do Word.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao Grammarly que funciona em português?",
+      "r": "Sim. O LanguageTool tem plano gratuito com suporte nativo ao português do Brasil e extensão para Chrome e Word, sem precisar de cartão de crédito."
+    },
+    {
+      "p": "O Grammarly funciona bem em português?",
+      "r": "O suporte ao português ainda é limitado no Grammarly. Para textos em PT-BR, o LanguageTool entrega resultados mais precisos e consistentes."
+    },
+    {
+      "p": "Qual alternativa ao Grammarly é melhor para e-mails profissionais em português?",
+      "r": "O Claude é excelente para revisar e reescrever e-mails profissionais em português, ajustando o tom para formal ou informal conforme necessário."
+    },
+    {
+      "p": "Tem alternativa ao Grammarly com extensão para o Chrome?",
+      "r": "Sim. O LanguageTool tem extensão oficial para Chrome que funciona em qualquer campo de texto do navegador, incluindo Gmail, Google Docs e redes sociais."
+    }
+  ]
+}

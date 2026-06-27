@@ -1,0 +1,113 @@
+{
+  "slug": "synthesia",
+  "alvo": "Synthesia",
+  "titulo": "6 Melhores Alternativas ao Synthesia em 2026 (Vídeos com Avatar de IA)",
+  "descricao": "O Synthesia está caro ou não atende ao que você precisa? Veja as melhores alternativas para criar vídeos com apresentador de IA em 2026, com preços e prós e contras.",
+  "intro": "O Synthesia popularizou os vídeos com avatar humano gerado por IA — ótimo para treinamentos, tutoriais e apresentações sem gravar câmera. Mas com US$29/mês no plano mais barato e poucos avatares no entry-level, muita gente busca alternativas mais acessíveis ou completas.",
+  "criterio": "Avaliamos por qualidade dos avatares, suporte ao português, número de avatares incluídos, preço de entrada e facilidade de uso. Preços mudam — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "HeyGen",
+      "emoji": "🎭",
+      "tags": ["Avatar realista", "Clone de vídeo", "Português"],
+      "nota": 9.3,
+      "preco_tier": 2,
+      "resumo": "O principal concorrente do Synthesia em 2026. Avatares mais realistas, suporte ao português, clone do seu próprio avatar em minutos e preço de entrada menor. Tem plano grátis para testar.",
+      "ideal": "Criadores de conteúdo e empresas que querem vídeos com apresentador de IA com qualidade máxima.",
+      "preco": "Plano grátis (1 min/mês) + pago a partir de US$24/mês",
+      "url": "https://heygen.com",
+      "afiliado": false,
+      "pros": ["Avatares mais realistas que o Synthesia", "Clone do seu avatar", "Suporte a PT-BR", "Plano grátis para testar"],
+      "cons": ["Plano grátis muito limitado (1 min/mês)", "Custo sobe com uso intenso"]
+    },
+    {
+      "nome": "D-ID",
+      "emoji": "👤",
+      "tags": ["Foto para vídeo", "Simples"],
+      "nota": 8.6,
+      "preco_tier": 2,
+      "resumo": "Transforma qualquer foto em um vídeo com a pessoa falando — basta enviar uma imagem e um texto ou áudio. Mais simples que o Synthesia, mas ótimo para vídeos rápidos e personalizados.",
+      "ideal": "Quem quer criar vídeos personalizados a partir de fotos sem precisar de avatares prontos.",
+      "preco": "Plano grátis (5 créditos) + pago a partir de US$5,90/mês",
+      "url": "https://www.d-id.com",
+      "afiliado": false,
+      "pros": ["Muito barato", "Usa qualquer foto como avatar", "Simples de usar"],
+      "cons": ["Qualidade inferior ao HeyGen/Synthesia", "Movimentos menos naturais", "Poucos recursos de edição"]
+    },
+    {
+      "nome": "Pictory",
+      "emoji": "📹",
+      "tags": ["Texto para vídeo", "Blog para vídeo"],
+      "nota": 8.4,
+      "preco_tier": 2,
+      "resumo": "Converte artigos de blog, scripts e textos longos em vídeos automaticamente, com narração por IA e imagens/clipes de stock. Ideal para repurposing de conteúdo escrito em vídeo.",
+      "ideal": "Blogueiros e marketeiros que querem transformar artigos escritos em vídeos rapidamente.",
+      "preco": "Plano grátis limitado + pago a partir de US$19/mês",
+      "url": "https://pictory.ai",
+      "afiliado": false,
+      "pros": ["Converte texto em vídeo automaticamente", "Biblioteca de stock integrada", "Bom para repurposing de conteúdo"],
+      "cons": ["Sem avatares humanos reais", "Narração por IA soa menos natural"]
+    },
+    {
+      "nome": "Colossyan",
+      "emoji": "🏢",
+      "tags": ["Corporativo", "Treinamento", "Multi-idioma"],
+      "nota": 8.5,
+      "preco_tier": 3,
+      "resumo": "Focado em vídeos corporativos de treinamento, com avatares diversificados, suporte a 70+ idiomas e ferramentas de colaboração em equipe. Forte concorrente do Synthesia no segmento empresarial.",
+      "ideal": "Empresas que produzem treinamentos corporativos e precisam de avatares multi-idioma.",
+      "preco": "A partir de US$28/mês",
+      "url": "https://www.colossyan.com",
+      "afiliado": false,
+      "pros": ["Foco em treinamento corporativo", "70+ idiomas", "Avatares diversificados", "Ferramentas de colaboração"],
+      "cons": ["Sem plano grátis", "Caro para uso individual"]
+    },
+    {
+      "nome": "InVideo AI",
+      "emoji": "🎞️",
+      "tags": ["Fácil", "Templates", "Redes sociais"],
+      "nota": 8.2,
+      "preco_tier": 2,
+      "resumo": "Plataforma de criação de vídeo com IA que inclui avatares, narração, templates e edição. Mais completa para criadores de conteúdo que precisam de vídeos prontos para redes sociais rapidamente.",
+      "ideal": "Criadores de conteúdo que querem vídeos para YouTube, TikTok e Instagram com menos esforço.",
+      "preco": "Plano grátis limitado + pago a partir de US$20/mês",
+      "url": "https://invideo.io",
+      "afiliado": false,
+      "pros": ["Templates prontos para redes sociais", "Avatar + narração + edição em um", "Plano grátis"],
+      "cons": ["Avatares menos realistas que HeyGen", "Marca d'água no plano grátis"]
+    },
+    {
+      "nome": "Runway ML (Gen-3)",
+      "emoji": "🎬",
+      "tags": ["Vídeo gerado por IA", "Criativo"],
+      "nota": 8.8,
+      "preco_tier": 3,
+      "resumo": "Para quem quer ir além de avatares e gerar cenas, efeitos e vídeos cinematográficos com IA. Runway é a escolha para criação artística, não para apresentações corporativas.",
+      "ideal": "Criadores e cineastas que querem gerar cenas e efeitos visuais com IA, não avatares corporativos.",
+      "preco": "Plano grátis + pago a partir de US$15/mês",
+      "url": "https://runwayml.com",
+      "afiliado": false,
+      "pros": ["Geração de vídeo artístico superior", "Efeitos e transições com IA", "Para usos criativos avançados"],
+      "cons": ["Não faz avatares humanos falando", "Mais difícil de usar", "Caro por segundo gerado"]
+    }
+  ],
+  "veredito": "Para quem quer uma alternativa direta ao Synthesia com qualidade superior, HeyGen é a escolha clara — avatares mais realistas, preço menor e suporte ao português. Para uso corporativo em escala, Colossyan é o concorrente mais direto. E se você só precisa de algo simples e barato, D-ID surpreende pelo preço.",
+  "faq": [
+    {
+      "p": "Qual a melhor alternativa ao Synthesia em português?",
+      "r": "HeyGen tem o melhor suporte ao português entre as alternativas, com vozes naturais e avatares realistas que leram scripts em PT-BR com boa entonação."
+    },
+    {
+      "p": "Existe alternativa gratuita ao Synthesia?",
+      "r": "HeyGen oferece 1 minuto de vídeo grátis por mês. D-ID tem 5 créditos gratuitos. InVideo AI tem plano grátis com marca d'água."
+    },
+    {
+      "p": "O HeyGen é melhor que o Synthesia?",
+      "r": "Em 2026, a maioria dos usuários considera o HeyGen superior em qualidade de avatar e preço de entrada. O Synthesia ainda leva vantagem em ferramentas de colaboração corporativa."
+    },
+    {
+      "p": "Qual alternativa ao Synthesia é melhor para treinamentos corporativos?",
+      "r": "Colossyan é o concorrente mais direto para treinamentos, com foco em empresas, 70+ idiomas e ferramentas de colaboração em equipe."
+    }
+  ]
+}

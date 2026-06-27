@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="Sobre o IA Alternativas — Quem Somos e Nossa Missão"
+  description="Saiba quem está por trás do IA Alternativas, nossa metodologia de avaliação e por que criamos comparativos independentes de ferramentas de IA em português."
+>
+  <div class="wrap">
+    <div class="article-hero">
+      <div class="article-meta reveal">
+        <span class="meta-chip">📖 Sobre nós</span>
+      </div>
+      <h1 class="reveal">Sobre o IA Alternativas</h1>
+      <p class="lead reveal">Comparativos honestos de ferramentas de IA — escritos em português, sem viés comercial.</p>
+    </div>
+
+    <div class="prose reveal">
+      <h2>Nossa missão</h2>
+      <p>O mercado de ferramentas de inteligência artificial cresce mais rápido do que qualquer pessoa consegue acompanhar. A cada semana surgem novas opções, preços mudam, planos gratuitos são cortados e ferramentas que eram referência ficam desatualizadas.</p>
+      <p>O <strong>IA Alternativas</strong> existe para uma coisa simples: ajudar pessoas de língua portuguesa a tomar decisões melhores sobre quais ferramentas de IA usar — sem precisar ler em inglês, sem ter que vasculhar dezenas de sites e sem cair em comparativos patrocinados que colocam o produto mais caro sempre em primeiro.</p>
+
+      <h2>Como avaliamos as ferramentas</h2>
+      <p>Cada comparativo segue o mesmo processo:</p>
+
+      <div class="method-grid">
+        <div class="method-card">
+          <div class="method-icon">🔍</div>
+          <h3>Pesquisa independente</h3>
+          <p>Pesquisamos as ferramentas a partir de fontes primárias — site oficial, documentação, fóruns de usuários e avaliações verificadas em G2, Capterra e Product Hunt.</p>
+        </div>
+        <div class="method-card">
+          <div class="method-icon">⚖️</div>
+          <h3>Critérios objetivos</h3>
+          <p>Avaliamos por qualidade em português, preço, plano gratuito, facilidade de uso e casos de uso específicos. Cada categoria recebe uma nota de 0 a 10.</p>
+        </div>
+        <div class="method-card">
+          <div class="method-icon">🔄</div>
+          <h3>Atualização contínua</h3>
+          <p>Preços e recursos mudam constantemente. Revisamos nossos artigos quando detectamos mudanças relevantes nas ferramentas comparadas.</p>
+        </div>
+        <div class="method-card">
+          <div class="method-icon">💬</div>
+          <h3>Foco no usuário brasileiro</h3>
+          <p>Priorizamos como cada ferramenta performa em português do Brasil, não apenas em inglês — porque isso faz diferença real no dia a dia.</p>
+        </div>
+      </div>
+
+      <h2>Transparência sobre afiliados</h2>
+      <p>Alguns links neste site levam a programas de afiliados. Isso significa que, se você assinar uma ferramenta pelo nosso link, podemos receber uma comissão — sem nenhum custo extra para você.</p>
+      <p><strong>Isso não influencia nossas avaliações.</strong> Ferramentas com links de afiliados recebem as mesmas notas objetivas que as demais. Se uma ferramenta afiliada for inferior, dizemos isso claramente. Todas as recomendações refletem nossa análise honesta, independentemente de acordos comerciais.</p>
+      <p>Links de afiliados são marcados com o badge <strong>"Afiliado"</strong> em verde nos comparativos.</p>
+
+      <h2>Contato</h2>
+      <p>Encontrou um erro, preço desatualizado ou quer sugerir uma ferramenta para analisarmos? Entre em contato pelo e-mail: <strong>contato@ia-alternativas.pages.dev</strong></p>
+    </div>
+  </div>
+
+  <style>
+    .prose h2 { margin-top: 40px; }
+    .prose p { color: var(--muted); line-height: 1.8; margin-bottom: 16px; }
+    .prose strong { color: var(--text); }
+    .method-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+      margin: 24px 0 32px;
+    }
+    @media(max-width:560px){ .method-grid { grid-template-columns: 1fr; } }
+    .method-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--r-md); padding: 20px;
+    }
+    .method-icon { font-size: 1.8rem; margin-bottom: 10px; }
+    .method-card h3 { font-size: 1rem; margin-bottom: 8px; color: var(--text); }
+    .method-card p { font-size: .875rem; color: var(--muted); margin: 0; }
+  </style>
+</Base>

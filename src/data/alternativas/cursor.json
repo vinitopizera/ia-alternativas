@@ -1,0 +1,99 @@
+{
+  "slug": "cursor",
+  "alvo": "Cursor",
+  "titulo": "5 Melhores Alternativas ao Cursor em 2026 (Editores de Código com IA)",
+  "descricao": "O Cursor ficou caro ou não é o que você precisa? Veja as melhores alternativas de editores de código com IA em 2026, incluindo opções gratuitas.",
+  "intro": "O Cursor virou referência em editores de código com IA integrada, mas US$20/mês pesam para muitos desenvolvedores — especialmente estudantes e freelancers. Em 2026, o mercado tem alternativas sólidas que entregam IA dentro do editor sem custo mensal.",
+  "criterio": "Avaliamos por qualidade das sugestões, chat com contexto do projeto, completions inline, suporte a linguagens, integração com ferramentas e preço. Preços mudam — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Windsurf (Codeium)",
+      "emoji": "🏄",
+      "tags": ["Editor IA nativo", "Agente", "Gratuito"],
+      "nota": 9.3,
+      "preco_tier": 1,
+      "resumo": "O principal concorrente do Cursor em 2026. Editor completo baseado em VS Code com agente de IA que escreve, refatora e corrige código em múltiplos arquivos. Plano gratuito generoso e Pro mais barato que o Cursor.",
+      "ideal": "Devs que querem experiência igual ao Cursor sem pagar US$20/mês.",
+      "preco": "Plano grátis + Pro a partir de US$15/mês",
+      "url": "https://windsurf.com",
+      "afiliado": false,
+      "pros": ["Plano grátis competitivo", "Agente de IA robusto", "Baseado em VS Code", "Mais barato que Cursor"],
+      "cons": ["Empresa menor que Cursor", "Menos plugins que VS Code nativo"]
+    },
+    {
+      "nome": "GitHub Copilot (no VS Code)",
+      "emoji": "🐙",
+      "tags": ["VS Code", "JetBrains", "Amplamente usado"],
+      "nota": 8.8,
+      "preco_tier": 2,
+      "resumo": "Manter seu editor atual (VS Code, JetBrains, Neovim) e adicionar o Copilot é a alternativa mais segura ao Cursor. Menor risco de migração, integração madura e suporte da Microsoft/GitHub.",
+      "ideal": "Devs satisfeitos com seu editor atual que querem IA sem trocar de ferramenta.",
+      "preco": "Gratuito para estudantes + US$10/mês para profissionais",
+      "url": "https://github.com/features/copilot",
+      "afiliado": false,
+      "pros": ["Sem trocar de editor", "Muito maduro e estável", "Grátis para estudantes", "Suporte da Microsoft"],
+      "cons": ["Chat menos avançado que Cursor", "Sem edição de múltiplos arquivos de uma vez"]
+    },
+    {
+      "nome": "Zed",
+      "emoji": "⚡",
+      "tags": ["Velocidade", "Colaboração", "Open source"],
+      "nota": 8.5,
+      "preco_tier": 1,
+      "resumo": "Editor escrito em Rust com foco em velocidade extrema. Tem IA integrada (via Claude e outros modelos), colaboração em tempo real e plano gratuito. Mais rápido que qualquer editor baseado em Electron.",
+      "ideal": "Devs que priorizam performance e velocidade do editor acima de tudo.",
+      "preco": "Plano grátis + Pro a partir de US$10/mês",
+      "url": "https://zed.dev",
+      "afiliado": false,
+      "pros": ["Editor mais rápido do mercado", "IA integrada com Claude", "Open source", "Colaboração em tempo real"],
+      "cons": ["Ainda em desenvolvimento (menos plugins)", "Disponível só para macOS e Linux (Windows em beta)"]
+    },
+    {
+      "nome": "Codeium (extensão)",
+      "emoji": "🆓",
+      "tags": ["Gratuito", "Multi-editor", "Completions"],
+      "nota": 8.7,
+      "preco_tier": 1,
+      "resumo": "Se você não quer mudar de editor, a extensão Codeium adiciona completions de IA e chat ao VS Code, JetBrains, Vim e 40+ outros editores — tudo gratuitamente para uso individual.",
+      "ideal": "Devs que querem IA no editor atual sem pagar nada.",
+      "preco": "100% gratuito para uso individual",
+      "url": "https://codeium.com",
+      "afiliado": false,
+      "pros": ["Totalmente gratuito", "40+ editores suportados", "Chat de IA incluído", "Sem limite de completions"],
+      "cons": ["Menos poderoso que Cursor para tarefas complexas", "Sem agente de múltiplos arquivos no grátis"]
+    },
+    {
+      "nome": "Continue (open source)",
+      "emoji": "🔓",
+      "tags": ["Open source", "Qualquer modelo", "VS Code"],
+      "nota": 8.2,
+      "preco_tier": 1,
+      "resumo": "Plugin open source que transforma o VS Code num Cursor — com chat, completions e edição de múltiplos arquivos. Você escolhe o modelo: Claude, GPT-4, Gemini ou Llama rodando localmente.",
+      "ideal": "Devs que querem controle total sobre o modelo de IA e preferem open source.",
+      "preco": "Gratuito e open source (paga só pelo modelo que usar)",
+      "url": "https://continue.dev",
+      "afiliado": false,
+      "pros": ["Open source", "Usa qualquer modelo", "Suporte a modelos locais", "Privacidade total"],
+      "cons": ["Configuração mais complexa", "Qualidade depende do modelo escolhido"]
+    }
+  ],
+  "veredito": "Para quem quer a experiência mais próxima ao Cursor com plano grátis melhor, Windsurf é a resposta direta. Quem não quer trocar de editor deve ficar com GitHub Copilot ou instalar Codeium gratuitamente. E devs que priorizam velocidade acima de tudo deveriam experimentar o Zed.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao Cursor?",
+      "r": "Sim. Codeium é totalmente gratuito para uso individual e roda em 40+ editores. Windsurf tem plano grátis generoso. Continue.dev é open source e usa modelos de sua escolha."
+    },
+    {
+      "p": "O Windsurf é melhor que o Cursor?",
+      "r": "Ambos são muito competitivos. Em 2026, Windsurf tem plano grátis mais generoso e preço Pro menor. Cursor tem ecossistema maior e mais histórico. Vale testar os dois."
+    },
+    {
+      "p": "Preciso trocar de editor para usar IA no código?",
+      "r": "Não. GitHub Copilot e Codeium funcionam como extensões no VS Code, JetBrains e outros editores — sem migração necessária."
+    },
+    {
+      "p": "Qual alternativa ao Cursor funciona com modelos locais?",
+      "r": "Continue.dev permite usar modelos como Llama e Mistral rodando localmente via Ollama, sem enviar código para servidores externos."
+    }
+  ]
+}

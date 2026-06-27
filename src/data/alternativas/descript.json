@@ -1,0 +1,113 @@
+{
+  "slug": "descript",
+  "alvo": "Descript",
+  "titulo": "6 Melhores Alternativas ao Descript em 2026 (Edição de Vídeo e Podcast com IA)",
+  "descricao": "O Descript ficou caro ou não atende ao que você precisa? Veja as melhores alternativas de edição de vídeo e podcast com IA em 2026.",
+  "intro": "O Descript revolucionou a edição de vídeo e podcast ao permitir editar pelo texto da transcrição. Mas US$24/mês no plano Creator afasta muita gente — e em 2026 existem alternativas que fazem coisas parecidas (e algumas superiores) por menos.",
+  "criterio": "Avaliamos por edição baseada em transcrição, remoção de palavras de preenchimento, clone de voz, qualidade do corte automático, suporte ao português e preço. Preços mudam — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Riverside.fm",
+      "emoji": "🎙️",
+      "tags": ["Gravação remota", "Transcrição", "Corte automático"],
+      "nota": 9.0,
+      "preco_tier": 2,
+      "resumo": "A melhor plataforma para gravar podcasts e entrevistas remotas com qualidade de estúdio, mais ferramentas de edição por IA incluindo transcrição, remoção de silêncios e corte por texto. Suporte ao português.",
+      "ideal": "Podcasters e criadores de conteúdo que gravam entrevistas remotas e querem edição simplificada.",
+      "preco": "Plano grátis limitado + pago a partir de US$15/mês",
+      "url": "https://riverside.fm",
+      "afiliado": false,
+      "pros": ["Gravação remota de alta qualidade", "Edição por transcrição", "Suporte a PT-BR", "Corte automático de silêncios"],
+      "cons": ["Foco em gravação remota (não edita arquivos externos facilmente)", "Plano grátis limitado"]
+    },
+    {
+      "nome": "Adobe Podcast",
+      "emoji": "🎧",
+      "tags": ["Qualidade de áudio", "Enhance", "Gratuito"],
+      "nota": 8.8,
+      "preco_tier": 1,
+      "resumo": "O recurso Enhance do Adobe Podcast remove ruído de fundo e melhora qualidade de áudio com um clique — algo que o Descript faz por edição manual. A transcrição e edição básica são gratuitas.",
+      "ideal": "Podcasters que querem melhorar qualidade de áudio automaticamente sem pagar por ferramenta completa.",
+      "preco": "Plano grátis + incluso no Adobe Creative Cloud",
+      "url": "https://podcast.adobe.com",
+      "afiliado": false,
+      "pros": ["Enhance de áudio gratuito e impressionante", "Remove ruído de fundo automaticamente", "Transcrição incluída"],
+      "cons": ["Menos recursos de edição completa que Descript", "Funcionalidade limitada no grátis"]
+    },
+    {
+      "nome": "Opus Clip",
+      "emoji": "✂️",
+      "tags": ["Clipes virais", "Repurposing", "Automático"],
+      "nota": 8.7,
+      "preco_tier": 2,
+      "resumo": "Foca em uma coisa: pegar seu vídeo longo (podcast, live, entrevista) e extrair automaticamente os melhores clipes para TikTok, Reels e Shorts. IA identifica os momentos mais virais.",
+      "ideal": "Criadores que querem transformar vídeos longos em clipes curtos para redes sociais sem editar manualmente.",
+      "preco": "Plano grátis (60 min/mês) + pago a partir de US$15/mês",
+      "url": "https://www.opus.pro",
+      "afiliado": false,
+      "pros": ["Extrai clipes virais automaticamente", "Adiciona legendas e B-roll automático", "Plano grátis generoso"],
+      "cons": ["Foco só em repurposing (não edição completa)", "Português ainda em desenvolvimento"]
+    },
+    {
+      "nome": "Kapwing",
+      "emoji": "🎬",
+      "tags": ["Edição online", "Legendas", "Colaboração"],
+      "nota": 8.4,
+      "preco_tier": 2,
+      "resumo": "Editor de vídeo online com IA para legendas automáticas, remoção de silêncios, transcrição e edição colaborativa. Interface mais simples que o Descript e sem necessidade de instalar nada.",
+      "ideal": "Criadores de conteúdo que querem edição de vídeo online simples com IA, sem instalar software.",
+      "preco": "Plano grátis (marca d'água) + pago a partir de US$16/mês",
+      "url": "https://www.kapwing.com",
+      "afiliado": false,
+      "pros": ["100% online, sem instalação", "Legendas automáticas em PT-BR", "Remoção de silêncios", "Colaboração em equipe"],
+      "cons": ["Marca d'água no plano grátis", "Menos poderoso que Descript para podcasts"]
+    },
+    {
+      "nome": "Otter.ai",
+      "emoji": "🦦",
+      "tags": ["Transcrição", "Reuniões", "Notas automáticas"],
+      "nota": 8.3,
+      "preco_tier": 2,
+      "resumo": "Foco em transcrição automática de reuniões e entrevistas com resumos por IA. Se o que você usa no Descript é principalmente a transcrição, o Otter.ai faz isso muito bem por menos.",
+      "ideal": "Profissionais que usam Descript principalmente para transcrever reuniões, entrevistas e podcasts.",
+      "preco": "Plano grátis (600 min/mês) + pago a partir de US$10/mês",
+      "url": "https://otter.ai",
+      "afiliado": false,
+      "pros": ["Transcrição em tempo real", "Plano grátis generoso", "Resumos automáticos", "Integração com Zoom/Meet"],
+      "cons": ["Não edita vídeo", "Português ainda em evolução", "Foco em reuniões, não em podcasts"]
+    },
+    {
+      "nome": "Podcastle",
+      "emoji": "🏰",
+      "tags": ["Podcast", "Edição por IA", "Clone de voz"],
+      "nota": 8.5,
+      "preco_tier": 2,
+      "resumo": "Plataforma completa para podcasts com gravação, edição por IA, transcrição, remoção de ruído e clone de voz. Interface mais simples que o Descript com foco específico em podcast.",
+      "ideal": "Podcasters iniciantes que querem uma plataforma all-in-one mais simples que o Descript.",
+      "preco": "Plano grátis + pago a partir de US$11,99/mês",
+      "url": "https://podcastle.ai",
+      "afiliado": false,
+      "pros": ["Tudo em um para podcast", "Clone de voz incluído", "Mais simples que Descript", "Preço acessível"],
+      "cons": ["Menor ecossistema que Descript", "Recursos de vídeo limitados"]
+    }
+  ],
+  "veredito": "Se você usa o Descript principalmente para gravar entrevistas e editar podcasts, Riverside.fm é a melhor troca — qualidade superior de gravação remota e edição por transcrição. Para melhorar áudio automaticamente sem pagar nada, Adobe Podcast Enhance é imbatível. E para transformar vídeos longos em clipes para redes sociais, Opus Clip faz isso melhor que o Descript.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao Descript?",
+      "r": "Sim. Adobe Podcast tem plano gratuito com Enhance de áudio impressionante. Opus Clip oferece 60 minutos por mês de clipes automáticos. Otter.ai tem 600 minutos gratuitos de transcrição."
+    },
+    {
+      "p": "Qual alternativa ao Descript funciona melhor em português?",
+      "r": "Riverside.fm e Kapwing têm bom suporte ao português para transcrição e legendas. Adobe Podcast também funciona bem com áudio em PT-BR."
+    },
+    {
+      "p": "O Descript tem clone de voz?",
+      "r": "Sim, o Descript tem Overdub para clonar sua voz. Entre as alternativas, Podcastle e ElevenLabs também oferecem clone de voz de qualidade."
+    },
+    {
+      "p": "Qual a melhor alternativa ao Descript para criadores do YouTube?",
+      "r": "Opus Clip é ideal para extrair clipes de vídeos do YouTube. Kapwing é bom para edição geral de vídeo online com legendas automáticas."
+    }
+  ]
+}

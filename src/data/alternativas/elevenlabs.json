@@ -1,0 +1,113 @@
+{
+  "slug": "elevenlabs",
+  "alvo": "ElevenLabs",
+  "titulo": "6 Melhores Alternativas ao ElevenLabs em 2026 (Voz com IA)",
+  "descricao": "O ElevenLabs ficou caro ou tem limitações para você? Veja as melhores alternativas de síntese de voz com IA em 2026, incluindo opções gratuitas e em português.",
+  "intro": "O ElevenLabs é referência em qualidade de voz gerada por IA, mas o plano gratuito é bem restrito e os planos pagos pesam no bolso para uso frequente. Em 2026, existem alternativas que geram vozes realistas, suportam português e têm preços muito mais acessíveis.",
+  "criterio": "Avaliamos por qualidade da voz em português, naturalidade, variedade de vozes, limites do plano grátis, preço e facilidade de integração via API. Preços podem mudar — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Murf AI",
+      "emoji": "🎙️",
+      "tags": ["Português", "Vozes naturais", "Apresentações"],
+      "nota": 9.0,
+      "preco_tier": 2,
+      "resumo": "Uma das melhores alternativas ao ElevenLabs com excelente suporte ao português. Tem vozes naturais para narração, apresentações e podcasts, além de editor de áudio integrado.",
+      "ideal": "Criadores de conteúdo que precisam de narração profissional em português sem gravar a própria voz.",
+      "preco": "Plano grátis limitado + pago a partir de US$19/mês",
+      "url": "https://murf.ai",
+      "afiliado": false,
+      "pros": ["Vozes em português de alta qualidade", "Editor de áudio integrado", "Sincronização com slides", "Variedade de tons e estilos"],
+      "cons": ["Plano grátis muito limitado", "Preço sobe rápido com volume alto"]
+    },
+    {
+      "nome": "Play.ht",
+      "emoji": "▶️",
+      "tags": ["API", "Podcasts", "Clone de voz"],
+      "nota": 8.7,
+      "preco_tier": 2,
+      "resumo": "Forte concorrente direto ao ElevenLabs: oferece clonagem de voz, vozes ultra-realistas e API robusta. Tem suporte a português e plano grátis para testar.",
+      "ideal": "Desenvolvedores e podcasters que precisam de API de voz de qualidade profissional.",
+      "preco": "Plano grátis + pago a partir de US$31,20/mês",
+      "url": "https://play.ht",
+      "afiliado": false,
+      "pros": ["Clonagem de voz", "API robusta", "Vozes ultra-realistas", "Suporte a PT-BR"],
+      "cons": ["Plano pago caro", "Interface menos intuitiva"]
+    },
+    {
+      "nome": "Speechify",
+      "emoji": "🔊",
+      "tags": ["Leitura em voz alta", "Acessibilidade"],
+      "nota": 8.4,
+      "preco_tier": 2,
+      "resumo": "Focado em transformar textos escritos em áudio para consumo pessoal — artigos, PDFs, e-books. Tem vozes em português e é muito usado para acessibilidade e produtividade.",
+      "ideal": "Quem quer ouvir textos longos (artigos, livros, documentos) em vez de ler.",
+      "preco": "Plano grátis + Premium a partir de ~US$139/ano",
+      "url": "https://speechify.com",
+      "afiliado": false,
+      "pros": ["Ótimo para ouvir textos longos", "App mobile excelente", "Velocidade ajustável"],
+      "cons": ["Foco em consumo, não em criação", "Não gera arquivos de áudio facilmente"]
+    },
+    {
+      "nome": "Lovo AI",
+      "emoji": "🎵",
+      "tags": ["Vozes expressivas", "Vídeos"],
+      "nota": 8.5,
+      "preco_tier": 2,
+      "resumo": "Especializado em vozes para vídeo com expressividade emocional — animação, jogos, narração de YouTube. Suporte a mais de 100 idiomas incluindo português.",
+      "ideal": "Criadores de vídeo no YouTube e animadores que precisam de narração expressiva.",
+      "preco": "Plano grátis + pago a partir de US$24/mês",
+      "url": "https://lovo.ai",
+      "afiliado": false,
+      "pros": ["Vozes expressivas para vídeo", "100+ idiomas", "Editor de vídeo integrado"],
+      "cons": ["Mais caro que concorrentes", "Foco em vídeo (menos flexível para outros usos)"]
+    },
+    {
+      "nome": "Google Text-to-Speech (via API)",
+      "emoji": "🔵",
+      "tags": ["API", "Desenvolvedor", "Escalável"],
+      "nota": 8.2,
+      "preco_tier": 1,
+      "resumo": "A API de voz do Google oferece vozes WaveNet e Neural2 de alta qualidade, com suporte excelente ao português brasileiro. Muito mais barata para uso em escala via API.",
+      "ideal": "Desenvolvedores que precisam de TTS de qualidade em escala com custo previsível.",
+      "preco": "Grátis até 1M caracteres/mês + US$4 por 1M chars adicionais",
+      "url": "https://cloud.google.com/text-to-speech",
+      "afiliado": false,
+      "pros": ["Custo muito baixo em escala", "Português brasileiro excelente", "API confiável do Google"],
+      "cons": ["Requer conhecimento técnico de API", "Sem interface visual"]
+    },
+    {
+      "nome": "Replica Studios",
+      "emoji": "🎭",
+      "tags": ["Games", "Animação", "Personagens"],
+      "nota": 8.0,
+      "preco_tier": 2,
+      "resumo": "Voltado para games e animação com vozes de personagem altamente expressivas. Usado por estúdios de jogos e animadores para dar vida a personagens fictícios.",
+      "ideal": "Desenvolvedores de games e criadores de animação que precisam de vozes de personagem convincentes.",
+      "preco": "Plano grátis + pago a partir de US$24/mês",
+      "url": "https://www.replicastudios.com",
+      "afiliado": false,
+      "pros": ["Excelente para personagens de games", "Expressividade emocional", "Licença comercial clara"],
+      "cons": ["Nicho (games/animação)", "Menos indicado para narração genérica"]
+    }
+  ],
+  "veredito": "Para a maioria dos criadores de conteúdo em português, o Murf AI é a melhor alternativa ao ElevenLabs: qualidade alta, suporte nativo a PT-BR e editor integrado. Para desenvolvedores que precisam de API barata em escala, o Google TTS é imbatível no custo. E quem precisa de clonagem de voz tem no Play.ht uma opção sólida.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao ElevenLabs em português?",
+      "r": "Sim. Murf AI, Play.ht e Lovo AI têm planos gratuitos com suporte ao português. A API do Google TTS oferece 1 milhão de caracteres por mês gratuitamente."
+    },
+    {
+      "p": "Qual alternativa ao ElevenLabs tem melhor qualidade de voz em português?",
+      "r": "Murf AI e Play.ht são os destaques para português brasileiro, com vozes naturais e boa entonação. Google TTS Neural2 também tem ótima qualidade para PT-BR."
+    },
+    {
+      "p": "Qual alternativa ao ElevenLabs tem clone de voz?",
+      "r": "Play.ht oferece clonagem de voz (Voice Cloning) com qualidade próxima ao ElevenLabs, a um preço menor. Murf AI também tem o recurso em planos pagos."
+    },
+    {
+      "p": "O ElevenLabs tem plano gratuito em 2026?",
+      "r": "Sim, mas com limite muito baixo (10 mil caracteres por mês). Para uso regular, alternativas como Murf AI e Play.ht oferecem planos gratuitos mais generosos."
+    }
+  ]
+}

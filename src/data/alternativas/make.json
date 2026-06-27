@@ -1,0 +1,99 @@
+{
+  "slug": "make",
+  "alvo": "Make (Integromat)",
+  "titulo": "7 Melhores Alternativas ao Make (Integromat) em 2026",
+  "descricao": "Make ficou caro ou complexo demais? Veja as melhores alternativas de automação de fluxos em 2026 — opções gratuitas, open source e mais simples que o Make.",
+  "intro": "O Make (antigo Integromat) é uma das plataformas de automação mais poderosas, mas pode ser intimidador para iniciantes e caro à medida que os fluxos escalam. Se você quer conectar apps e automatizar tarefas sem pagar os preços do Make, estas são as melhores alternativas em 2026 — incluindo opções gratuitas e open source.",
+  "criterio": "Avaliamos cada ferramenta por facilidade de uso, variedade de integrações, preço de entrada e escalabilidade. Os preços mudam — confirme sempre no site oficial.",
+  "tools": [
+    {
+      "nome": "n8n",
+      "emoji": "⚙️",
+      "tags": ["Open Source", "Self-hosted", "Desenvolvedores"],
+      "nota": 9.1,
+      "preco_tier": 1,
+      "resumo": "A alternativa open source mais poderosa ao Make: self-hosted é completamente gratuito, com visual de fluxos parecido e mais de 400 integrações nativas. Ideal para quem tem conhecimento técnico.",
+      "ideal": "Desenvolvedores ou equipes técnicas que querem controle total e custo zero.",
+      "preco": "Grátis (self-hosted) + cloud a partir de ~US$24/mês",
+      "url": "https://n8n.io",
+      "afiliado": false,
+      "pros": ["100% gratuito no self-hosted", "Código aberto e extensível", "Mais de 400 integrações", "Fluxos visuais parecidos com Make"],
+      "cons": ["Requer servidor para self-hosting", "Curva de aprendizado técnica", "Suporte limitado na versão grátis"]
+    },
+    {
+      "nome": "Zapier",
+      "emoji": "⚡",
+      "tags": ["Popular", "Fácil de usar", "Mais integrações"],
+      "nota": 8.6,
+      "preco_tier": 3,
+      "resumo": "O líder do mercado de automação: mais de 7.000 integrações e extremamente fácil de usar. É mais caro que o Make, mas mais simples para quem não é técnico.",
+      "ideal": "Equipes não-técnicas que precisam de muitas integrações e querem configurar em minutos.",
+      "preco": "Plano grátis limitado + pago a partir de ~US$20/mês",
+      "url": "https://zapier.com",
+      "afiliado": false,
+      "pros": ["Mais de 7.000 integrações", "Mais fácil que Make", "Reputação consolidada", "Plano grátis disponível"],
+      "cons": ["Caro para volume alto", "Plano grátis muito limitado", "Menos poderoso que Make para fluxos complexos"]
+    },
+    {
+      "nome": "Pabbly Connect",
+      "emoji": "🔗",
+      "tags": ["Custo-benefício", "Lifetime deal"],
+      "nota": 8.3,
+      "preco_tier": 1,
+      "resumo": "A opção mais barata do mercado — não cobra por tarefa ou por operação, apenas por fluxo. Tem opção de pagamento único (lifetime) que é imbatível para quem quer economizar.",
+      "ideal": "Quem quer custo fixo baixo e volume alto de automações.",
+      "preco": "A partir de ~US$19/mês (ou lifetime a partir de ~US$249)",
+      "url": "https://www.pabbly.com/connect/",
+      "afiliado": false,
+      "pros": ["Não cobra por tarefa/operação", "Lifetime deal disponível", "Bom custo-benefício", "Interface simples"],
+      "cons": ["Menos integrações que Zapier", "Velocidade de execução pode variar", "Suporte menos ágil"]
+    },
+    {
+      "nome": "Pipedream",
+      "emoji": "🛠️",
+      "tags": ["Desenvolvedores", "API", "Gratuito"],
+      "nota": 8.8,
+      "preco_tier": 1,
+      "resumo": "Plataforma de automação orientada a desenvolvedores: permite escrever código JavaScript/Python diretamente nos fluxos. Tier gratuito muito generoso com execuções ilimitadas.",
+      "ideal": "Desenvolvedores que querem a flexibilidade de código dentro de fluxos visuais.",
+      "preco": "Grátis (500k créditos/mês) + pago a partir de ~US$29/mês",
+      "url": "https://pipedream.com",
+      "afiliado": false,
+      "pros": ["Tier gratuito generoso", "Suporte a código real (JS/Python)", "APIs nativas de milhares de serviços", "Execução rápida"],
+      "cons": ["Mais técnico que Make", "Interface menos visual", "Documentação em inglês"]
+    },
+    {
+      "nome": "Activepieces",
+      "emoji": "🧩",
+      "tags": ["Open Source", "Self-hosted", "Fácil"],
+      "nota": 7.9,
+      "preco_tier": 1,
+      "resumo": "Alternativa open source mais moderna e com interface mais amigável que o n8n. Crescendo rápido, com foco em facilidade de uso sem abrir mão do self-hosting gratuito.",
+      "ideal": "Quem quer self-hosting grátis mas com interface mais simples que n8n.",
+      "preco": "Grátis (self-hosted) + cloud a partir de ~US$19/mês",
+      "url": "https://www.activepieces.com",
+      "afiliado": false,
+      "pros": ["Open source e gratuito", "Interface mais amigável que n8n", "Crescimento rápido da comunidade", "Instalação simples via Docker"],
+      "cons": ["Menos integrações que concorrentes maduros", "Comunidade menor", "Menos recursos avançados"]
+    }
+  ],
+  "veredito": "Para a maioria dos usuários técnicos, o n8n é a melhor alternativa ao Make: open source, self-hosted gratuito e igualmente poderoso. Para equipes sem perfil técnico, o Zapier oferece a maior facilidade, apesar do custo maior. Se o preço é a principal dor, o Pabbly Connect tem o melhor custo fixo do mercado — especialmente com o lifetime deal.",
+  "faq": [
+    {
+      "p": "Qual é a alternativa gratuita ao Make?",
+      "r": "n8n e Activepieces são gratuitos no modelo self-hosted. Pipedream tem um tier gratuito muito generoso na nuvem. Zapier tem plano grátis, mas muito limitado."
+    },
+    {
+      "p": "n8n é mais difícil que o Make?",
+      "r": "Depende do perfil. O n8n exige configurar um servidor para self-hosting, o que requer conhecimento técnico. Para fluxos visuais em si, os dois têm complexidade parecida."
+    },
+    {
+      "p": "Qual alternativa ao Make tem mais integrações?",
+      "r": "Zapier lidera com mais de 7.000 integrações. O Make tem cerca de 1.500, e o n8n tem mais de 400 nativas, mas permite criar integrações customizadas via API."
+    },
+    {
+      "p": "Pabbly Connect é confiável?",
+      "r": "Sim, é uma opção estabelecida no mercado desde 2019 com boas avaliações. A principal vantagem é o modelo de cobrança por fluxo, não por operação."
+    }
+  ]
+}

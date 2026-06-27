@@ -1,0 +1,113 @@
+{
+  "slug": "adobe-firefly",
+  "alvo": "Adobe Firefly",
+  "titulo": "6 Melhores Alternativas ao Adobe Firefly em 2026",
+  "descricao": "Adobe Firefly exige assinatura Creative Cloud? Veja as melhores alternativas de geração de imagens com IA em 2026, com opções gratuitas e sem precisar da Adobe.",
+  "intro": "O Adobe Firefly trouxe IA generativa para o ecossistema da Adobe, mas está preso atrás de uma assinatura do Creative Cloud que pode custar caro. Se você quer gerar imagens, editar com IA ou criar arte digital sem depender da Adobe, estas alternativas entregam resultados iguais ou melhores — muitas vezes de graça.",
+  "criterio": "Comparamos qualidade visual, facilidade de uso, preço de entrada e versatilidade para diferentes estilos. Os preços mudam — confirme sempre no site oficial.",
+  "tools": [
+    {
+      "nome": "Midjourney",
+      "emoji": "🎨",
+      "tags": ["Melhor qualidade", "Arte", "Profissional"],
+      "nota": 9.4,
+      "preco_tier": 2,
+      "resumo": "O padrão ouro em geração de imagens com IA: qualidade artística inigualável, especialmente para ilustrações, concept art e imagens fotorrealistas. Sem plano gratuito, mas vale cada centavo.",
+      "ideal": "Artistas, designers e criativos que priorizam a máxima qualidade visual.",
+      "preco": "A partir de ~US$10/mês (sem plano grátis)",
+      "url": "https://www.midjourney.com",
+      "afiliado": false,
+      "pros": ["Melhor qualidade de imagem do mercado", "Estilos artísticos incríveis", "Comunidade ativa no Discord", "Atualizações frequentes"],
+      "cons": ["Sem plano gratuito", "Interface via Discord (não intuitiva)", "Controle limitado sobre detalhes"]
+    },
+    {
+      "nome": "Leonardo.ai",
+      "emoji": "🖼️",
+      "tags": ["Grátis", "Versátil", "Melhor custo-benefício"],
+      "nota": 8.9,
+      "preco_tier": 1,
+      "resumo": "A melhor alternativa gratuita: plano free generoso com 150 créditos diários, múltiplos modelos especializados e recursos avançados de edição. Interface web intuitiva.",
+      "ideal": "Quem quer alta qualidade sem pagar, especialmente para personagens e game art.",
+      "preco": "Plano grátis + pago a partir de ~US$12/mês",
+      "url": "https://leonardo.ai",
+      "afiliado": false,
+      "pros": ["Plano grátis generoso (150 créditos/dia)", "Múltiplos modelos especializados", "Ótimo para personagens e game art", "Interface web amigável"],
+      "cons": ["Fila de espera nos planos grátis", "Modelos avançados exigem plano pago", "Às vezes inconsistente nos detalhes"]
+    },
+    {
+      "nome": "DALL-E 3",
+      "emoji": "🤖",
+      "tags": ["Instrução em português", "Fácil", "ChatGPT"],
+      "nota": 8.5,
+      "preco_tier": 2,
+      "resumo": "Integrado ao ChatGPT Plus, o DALL-E 3 entende instruções em português e é o melhor em seguir descrições complexas com precisão. Ideal para quem já usa ChatGPT.",
+      "ideal": "Usuários do ChatGPT que querem gerar imagens sem sair do fluxo de trabalho.",
+      "preco": "Incluído no ChatGPT Plus (~US$20/mês)",
+      "url": "https://openai.com/dall-e-3",
+      "afiliado": false,
+      "pros": ["Entende instruções em português", "Excelente precisão nas descrições", "Integrado ao ChatGPT", "Geração rápida"],
+      "cons": ["Requer assinatura ChatGPT Plus", "Menos artístico que Midjourney", "Sem controle de estilo fino"]
+    },
+    {
+      "nome": "Ideogram",
+      "emoji": "✍️",
+      "tags": ["Texto em imagens", "Grátis", "Design"],
+      "nota": 8.2,
+      "preco_tier": 1,
+      "resumo": "O melhor para gerar imagens com texto legível integrado — logos, cartazes e thumbnails com letras que realmente ficam corretas. Diferencial único em relação ao Firefly.",
+      "ideal": "Criadores que precisam de imagens com textos, logos ou elementos tipográficos.",
+      "preco": "Plano grátis + pago a partir de ~US$8/mês",
+      "url": "https://ideogram.ai",
+      "afiliado": false,
+      "pros": ["Melhor do mercado para texto em imagens", "Plano grátis disponível", "Bom para logos e thumbnails", "Interface simples"],
+      "cons": ["Menos versátil para arte geral", "Modelos menores que concorrentes", "Recursos avançados requerem plano pago"]
+    },
+    {
+      "nome": "Canva AI (Magic Media)",
+      "emoji": "✨",
+      "tags": ["Fácil", "Design completo", "Português"],
+      "nota": 7.8,
+      "preco_tier": 2,
+      "resumo": "Se você já usa Canva Pro, o Magic Media gera imagens com IA direto no editor, sem sair do fluxo de design. Qualidade mediana, mas a praticidade é imbatível para quem vive no Canva.",
+      "ideal": "Usuários do Canva Pro que querem IA integrada ao editor sem apps externos.",
+      "preco": "Incluído no Canva Pro (~US$15/mês)",
+      "url": "https://www.canva.com",
+      "afiliado": false,
+      "pros": ["Integrado ao editor Canva", "Sem precisar mudar de ferramenta", "Interface em português", "Edição pós-geração imediata"],
+      "cons": ["Qualidade inferior ao Midjourney/Leonardo", "Requer assinatura Canva Pro", "Menos controle criativo"]
+    },
+    {
+      "nome": "Stable Diffusion",
+      "emoji": "🔓",
+      "tags": ["Open Source", "Gratuito", "Técnico"],
+      "nota": 9.0,
+      "preco_tier": 1,
+      "resumo": "O modelo open source mais poderoso: totalmente gratuito, sem censura e customizável com milhares de modelos da comunidade. Requer hardware (GPU) ou serviços em nuvem como Civitai ou RunDiffusion.",
+      "ideal": "Usuários técnicos que querem controle total e custo zero.",
+      "preco": "Grátis (local) ou serviços de nuvem a partir de ~US$10/mês",
+      "url": "https://stability.ai",
+      "afiliado": false,
+      "pros": ["Completamente gratuito (local)", "Sem restrições de conteúdo", "Milhares de modelos customizados", "Controle total sobre parâmetros"],
+      "cons": ["Requer GPU potente para rodar local", "Curva de aprendizado alta", "Configuração técnica necessária"]
+    }
+  ],
+  "veredito": "Para a maioria dos usuários, o Leonardo.ai é a melhor alternativa ao Adobe Firefly: plano gratuito generoso, múltiplos modelos e ótima qualidade. Se você quer o topo em qualidade artística, o Midjourney não tem rival. Para imagens com texto integrado, o Ideogram é único. E se você já usa ChatGPT Plus, o DALL-E 3 está a um clique de distância.",
+  "faq": [
+    {
+      "p": "Qual é a alternativa gratuita ao Adobe Firefly?",
+      "r": "Leonardo.ai e Ideogram têm planos gratuitos generosos. O Stable Diffusion é completamente gratuito se você tiver uma GPU, ou via serviços de nuvem baratos."
+    },
+    {
+      "p": "Qual tem melhor qualidade que o Adobe Firefly?",
+      "r": "Midjourney supera o Firefly em qualidade artística e fotorrealismo. Leonardo.ai também entrega resultados superiores em muitos estilos."
+    },
+    {
+      "p": "Preciso do Creative Cloud para usar o Firefly?",
+      "r": "O Adobe Firefly tem um acesso web gratuito limitado, mas os recursos completos estão nos apps do Creative Cloud. As alternativas listadas funcionam de forma independente."
+    },
+    {
+      "p": "Qual alternativa gera melhor texto dentro das imagens?",
+      "r": "Ideogram é o líder nessa categoria — especializado em gerar imagens onde letras e textos ficam legíveis e bem integrados."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "notion",
+  "alvo": "Notion",
+  "titulo": "7 Melhores Alternativas ao Notion em 2026 (Grátis e Pagas)",
+  "descricao": "Notion ficou lento, caro ou complexo demais? Veja as melhores alternativas em 2026 — para anotações, wikis de equipe e gestão de projetos, com opções gratuitas e open source.",
+  "intro": "O Notion é a plataforma de produtividade mais famosa do mercado, mas tem seus problemas: pode ficar lento com muitos dados, o plano gratuito tem limitações, e a curva de aprendizado assusta muita gente. Se você quer uma alternativa mais rápida, mais simples ou mais barata, estas são as melhores opções em 2026.",
+  "criterio": "Avaliamos velocidade, facilidade de uso, recursos de colaboração, preço e disponibilidade offline. Os preços mudam — confirme sempre no site oficial.",
+  "tools": [
+    {
+      "nome": "Obsidian",
+      "emoji": "💎",
+      "tags": ["Local-first", "Markdown", "Grátis", "Privacidade"],
+      "nota": 9.2,
+      "preco_tier": 1,
+      "resumo": "A alternativa favorita de quem quer controle total: arquivos locais em Markdown, sem servidor, extremamente rápido e com uma comunidade de plugins incríveis. Sync entre dispositivos é pago, mas o app em si é grátis.",
+      "ideal": "Pesquisadores, escritores e power users que priorizam privacidade, velocidade e controle dos seus dados.",
+      "preco": "Grátis + Sync a partir de ~US$5/mês (opcional)",
+      "url": "https://obsidian.md",
+      "afiliado": false,
+      "pros": ["Completamente gratuito para uso local", "Ultra rápido (arquivos locais)", "Markdown puro — sem lock-in", "Comunidade enorme de plugins", "Funciona offline por padrão"],
+      "cons": ["Sem colaboração em tempo real", "Interface menos bonita que Notion", "Sync entre dispositivos é pago", "Curva de aprendizado para plugins"]
+    },
+    {
+      "nome": "ClickUp",
+      "emoji": "✅",
+      "tags": ["Gestão de projetos", "Colaboração", "Grátis generoso"],
+      "nota": 8.7,
+      "preco_tier": 1,
+      "resumo": "Mais que um substituto do Notion: é um gerenciador de projetos completo com docs, tarefas, sprints e chat integrado. Plano gratuito muito generoso — ideal para equipes.",
+      "ideal": "Equipes que querem substituir Notion + Trello/Jira com uma ferramenta só.",
+      "preco": "Plano grátis robusto + pago a partir de ~US$7/usuário/mês",
+      "url": "https://clickup.com",
+      "afiliado": false,
+      "pros": ["Plano gratuito muito completo", "Docs + tarefas + sprints integrados", "Ótimo para equipes", "Atualizações frequentes"],
+      "cons": ["Interface pode ser avassaladora no início", "Muitos recursos = curva de aprendizado", "App mobile menos polido"]
+    },
+    {
+      "nome": "Anytype",
+      "emoji": "🔷",
+      "tags": ["Open Source", "Local-first", "Grátis"],
+      "nota": 8.4,
+      "preco_tier": 1,
+      "resumo": "A alternativa open source mais parecida com o Notion: blocos, bancos de dados, relacionamentos entre páginas. Local-first com sync criptografado — seus dados nunca vão para servidores de terceiros.",
+      "ideal": "Quem ama o Notion mas quer privacidade total e zero dependência de servidor externo.",
+      "preco": "Grátis + planos pagos a partir de ~US$10/mês (para equipes)",
+      "url": "https://anytype.io",
+      "afiliado": false,
+      "pros": ["Open source e local-first", "Interface muito parecida com Notion", "Sync criptografado ponta a ponta", "Totalmente gratuito para uso pessoal"],
+      "cons": ["Ainda em desenvolvimento ativo (menos estável)", "Menos integrações que Notion", "Colaboração em tempo real limitada"]
+    },
+    {
+      "nome": "Coda",
+      "emoji": "📄",
+      "tags": ["Docs avançados", "Automação", "Equipes"],
+      "nota": 8.5,
+      "preco_tier": 2,
+      "resumo": "Docs com superpoderes: mistura documento, planilha e app em uma única página. Tem automações, botões, fórmulas e integrações que transformam um doc em um mini-sistema.",
+      "ideal": "Equipes que precisam de docs que fazem mais que texto — automações, formulários e relatórios.",
+      "preco": "Plano grátis + pago a partir de ~US$10/usuário/mês",
+      "url": "https://coda.io",
+      "afiliado": false,
+      "pros": ["Docs com automações e botões", "Mistura doc + planilha + app", "Integrações nativas robustas", "Plano grátis disponível"],
+      "cons": ["Plano pago caro para equipes", "Curva de aprendizado para recursos avançados", "Menos foco em anotações pessoais"]
+    },
+    {
+      "nome": "Confluence",
+      "emoji": "🏢",
+      "tags": ["Equipes", "Enterprise", "Wiki"],
+      "nota": 7.6,
+      "preco_tier": 2,
+      "resumo": "O padrão corporativo para wikis e documentação de equipe. Integração nativa com Jira e outros produtos Atlassian. Gratuito para até 10 usuários.",
+      "ideal": "Equipes corporativas que já usam Jira e precisam de wiki centralizado.",
+      "preco": "Grátis (até 10 usuários) + pago a partir de ~US$5,75/usuário/mês",
+      "url": "https://www.atlassian.com/software/confluence",
+      "afiliado": false,
+      "pros": ["Padrão corporativo reconhecido", "Integração nativa com Jira", "Grátis para times pequenos", "Robusto e escalável"],
+      "cons": ["Interface datada e pesada", "Curva de aprendizado alta", "Caro para equipes grandes", "Menos flexível que Notion"]
+    },
+    {
+      "nome": "Craft",
+      "emoji": "✍️",
+      "tags": ["Design bonito", "Mac/iOS", "Escrita"],
+      "nota": 8.1,
+      "preco_tier": 1,
+      "resumo": "O editor de notas mais bonito do mercado, com design polido e foco em escrita. Funciona offline, tem exportação excelente e é muito mais rápido que o Notion. Melhor em Mac e iOS.",
+      "ideal": "Escritores e criativos que usam Mac/iPhone e priorizam design e experiência de escrita.",
+      "preco": "Grátis (limitado) + pago a partir de ~US$5/mês",
+      "url": "https://www.craft.do",
+      "afiliado": false,
+      "pros": ["Interface mais bonita do mercado", "Muito rápido e responsivo", "Funciona offline", "Ótima exportação (PDF, Word, Markdown)"],
+      "cons": ["Melhor apenas em Mac/iOS", "Versão Windows limitada", "Sem bancos de dados como Notion", "Menos recursos para equipes"]
+    },
+    {
+      "nome": "Logseq",
+      "emoji": "🔗",
+      "tags": ["Open Source", "Gratuito", "Zettelkasten"],
+      "nota": 8.3,
+      "preco_tier": 1,
+      "resumo": "Ferramenta de anotações em formato de grafo e outline, open source e local-first. Excelente para quem usa o método Zettelkasten ou quer conectar ideias de forma não-linear.",
+      "ideal": "Pesquisadores e estudiosos que trabalham com conhecimento conectado e métodos como Zettelkasten.",
+      "preco": "Grátis e open source",
+      "url": "https://logseq.com",
+      "afiliado": false,
+      "pros": ["100% grátis e open source", "Anotações em forma de grafo", "Local-first", "Excelente para pesquisa acadêmica"],
+      "cons": ["Interface menos intuitiva", "Não ideal para gestão de projetos", "Menos recursos de formatação que Notion"]
+    }
+  ],
+  "veredito": "Se você quer privacidade e velocidade, o Obsidian é a escolha mais inteligente para uso pessoal. Para equipes, o ClickUp oferece o melhor plano gratuito com gestão completa de projetos. Quem ama o Notion mas quer open source e privacidade vai se identificar com o Anytype. E para escrita pura com foco no design, o Craft é imbatível — especialmente no Mac.",
+  "faq": [
+    {
+      "p": "Qual a melhor alternativa gratuita ao Notion?",
+      "r": "Para uso pessoal, Obsidian é completamente gratuito e muito mais rápido. Para equipes, ClickUp tem o plano gratuito mais generoso do mercado."
+    },
+    {
+      "p": "Existe alternativa open source ao Notion?",
+      "r": "Sim. Anytype e Logseq são ambos open source e local-first. O Anytype é o mais parecido com o Notion em experiência."
+    },
+    {
+      "p": "Por que o Notion fica lento?",
+      "r": "O Notion armazena tudo em banco de dados na nuvem e carrega dados dinamicamente, o que gera latência — especialmente em workspaces grandes. Alternativas como Obsidian e Craft usam arquivos locais e são muito mais rápidas."
+    },
+    {
+      "p": "Qual é mais fácil de usar que o Notion?",
+      "r": "Craft tem a curva de aprendizado mais baixa para anotações. Para gestão de projetos, o ClickUp tem uma interface mais guiada, apesar de mais recursos."
+    }
+  ]
+}

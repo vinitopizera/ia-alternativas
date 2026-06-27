@@ -1,0 +1,99 @@
+{
+  "slug": "murf-ai",
+  "alvo": "Murf AI",
+  "titulo": "5 Melhores Alternativas ao Murf AI em 2026 (Voz com IA em Português)",
+  "descricao": "O Murf AI ficou caro ou não tem a voz que você precisa? Veja as melhores alternativas de síntese de voz com IA em 2026, com suporte ao português.",
+  "intro": "O Murf AI é uma das melhores ferramentas de narração com IA, mas o plano mais acessível é limitado e o Pro custa US$26/mês. Em 2026, existem alternativas com qualidade similar, suporte ao português e preços mais competitivos.",
+  "criterio": "Avaliamos por qualidade de voz em português, naturalidade, variedade de vozes, plano grátis, velocidade de geração e preço. Preços mudam — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "ElevenLabs",
+      "emoji": "🎙️",
+      "tags": ["Qualidade máxima", "Clone de voz", "API"],
+      "nota": 9.4,
+      "preco_tier": 2,
+      "resumo": "A referência em síntese de voz com IA em 2026. Qualidade de voz superior ao Murf em naturalidade e emoção, com clone de voz, suporte ao português e API robusta. Plano grátis de 10k caracteres/mês.",
+      "ideal": "Criadores que precisam da maior qualidade de voz disponível e podem investir no plano pago.",
+      "preco": "Plano grátis (10k chars/mês) + pago a partir de US$5/mês",
+      "url": "https://elevenlabs.io",
+      "afiliado": false,
+      "pros": ["Melhor qualidade de voz do mercado", "Clone de voz realista", "API robusta", "Suporte a PT-BR"],
+      "cons": ["Plano grátis muito limitado (10k chars)", "Pode ficar caro em alto volume"]
+    },
+    {
+      "nome": "Play.ht",
+      "emoji": "▶️",
+      "tags": ["Clone de voz", "API", "Podcast"],
+      "nota": 8.8,
+      "preco_tier": 2,
+      "resumo": "Forte concorrente com vozes ultra-realistas, clone de voz e API. Suporte a português e plano grátis para testar. Preço de entrada similar ao Murf mas com mais vozes incluídas.",
+      "ideal": "Podcasters e devs que precisam de API de voz de qualidade com clone de voz.",
+      "preco": "Plano grátis + pago a partir de US$31,20/mês",
+      "url": "https://play.ht",
+      "afiliado": false,
+      "pros": ["Vozes ultra-realistas", "Clone de voz incluído", "API robusta", "Suporte a PT-BR"],
+      "cons": ["Plano pago mais caro que Murf", "Interface menos intuitiva"]
+    },
+    {
+      "nome": "Lovo AI",
+      "emoji": "🎵",
+      "tags": ["Vídeo", "Expressivo", "100+ idiomas"],
+      "nota": 8.6,
+      "preco_tier": 2,
+      "resumo": "Especializado em vozes para vídeo com expressividade emocional. Tem editor de vídeo integrado e mais de 100 idiomas incluindo português. Alternativa direta ao Murf para criadores de vídeo.",
+      "ideal": "YouTubers e criadores de curso que precisam de narração expressiva para vídeos.",
+      "preco": "Plano grátis + pago a partir de US$24/mês",
+      "url": "https://lovo.ai",
+      "afiliado": false,
+      "pros": ["Editor de vídeo integrado", "Vozes expressivas", "100+ idiomas", "Sincronização com vídeo"],
+      "cons": ["Mais caro que Murf", "Foco em vídeo (menos flexível para áudio puro)"]
+    },
+    {
+      "nome": "Speechify",
+      "emoji": "🔊",
+      "tags": ["Leitura", "Acessibilidade", "Mobile"],
+      "nota": 8.3,
+      "preco_tier": 3,
+      "resumo": "Focado em transformar qualquer texto em áudio para consumo pessoal. App mobile excelente para ouvir artigos, PDFs e e-books em português com vozes naturais.",
+      "ideal": "Quem quer ouvir conteúdo escrito em português enquanto faz outra coisa.",
+      "preco": "Plano grátis + Premium a partir de ~US$139/ano",
+      "url": "https://speechify.com",
+      "afiliado": false,
+      "pros": ["App mobile excelente", "Suporte a PT-BR", "Ouve PDFs e artigos", "Velocidade ajustável"],
+      "cons": ["Foco em consumo, não em criação", "Não gera arquivos de áudio facilmente", "Caro no anual"]
+    },
+    {
+      "nome": "Google Text-to-Speech API",
+      "emoji": "🔵",
+      "tags": ["API", "Escalável", "PT-BR nativo"],
+      "nota": 8.4,
+      "preco_tier": 1,
+      "resumo": "Para uso em escala via API, o Google TTS com vozes Neural2 e Studio tem qualidade surpreendente em português brasileiro, com custo muito menor que Murf para grandes volumes.",
+      "ideal": "Desenvolvedores que precisam de TTS de qualidade em PT-BR para apps ou automações.",
+      "preco": "1 milhão de caracteres grátis/mês + US$4 por 1M chars adicionais",
+      "url": "https://cloud.google.com/text-to-speech",
+      "afiliado": false,
+      "pros": ["Custo muito baixo em escala", "Português brasileiro excelente", "API confiável", "1M chars grátis/mês"],
+      "cons": ["Exige conhecimento de API", "Sem interface visual", "Não tem clone de voz"]
+    }
+  ],
+  "veredito": "Para qualidade máxima de voz em português, ElevenLabs supera o Murf — apesar do plano grátis mais restrito. Para criadores de vídeo que querem substituição direta, Lovo AI é a mais completa. E para devs que precisam de TTS barato em escala, Google TTS Neural2 em português é imbatível no custo.",
+  "faq": [
+    {
+      "p": "Qual alternativa ao Murf AI tem melhor qualidade em português?",
+      "r": "ElevenLabs lidera em qualidade e naturalidade em português. Play.ht é o segundo melhor. Google TTS Neural2 entrega boa qualidade por um custo muito menor."
+    },
+    {
+      "p": "Existe alternativa gratuita ao Murf AI?",
+      "r": "ElevenLabs tem 10.000 caracteres gratuitos por mês. Google TTS oferece 1 milhão de caracteres grátis via API. Lovo AI e Play.ht também têm planos grátis."
+    },
+    {
+      "p": "Qual alternativa ao Murf AI tem clone de voz?",
+      "r": "ElevenLabs tem a melhor clonagem de voz do mercado. Play.ht também oferece o recurso. Ambos permitem clonar sua voz para narração personalizada."
+    },
+    {
+      "p": "O Murf AI funciona bem em português do Brasil?",
+      "r": "Sim, o Murf tem vozes em PT-BR, mas a qualidade ainda é inferior ao ElevenLabs e Google TTS Neural2 para o português brasileiro."
+    }
+  ]
+}

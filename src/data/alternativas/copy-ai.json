@@ -1,0 +1,99 @@
+{
+  "slug": "copy-ai",
+  "alvo": "Copy.ai",
+  "titulo": "7 Melhores Alternativas ao Copy.ai em 2026 (Mais Baratas e Completas)",
+  "descricao": "O Copy.ai ficou caro ou limitado? Veja as melhores alternativas de IA para copywriting e criação de conteúdo em 2026, com preços reais e para quem cada uma serve.",
+  "intro": "O Copy.ai foi um dos primeiros geradores de copy com IA, mas nos últimos anos o preço subiu e os planos gratuitos foram cortados. Se você escreve anúncios, posts, e-mails ou descrições de produto, existem opções melhores — e mais baratas — em 2026.",
+  "criterio": "Avaliamos por qualidade do texto em português, variedade de templates, limite de palavras, preço e facilidade de uso. Preços podem mudar — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Writesonic",
+      "emoji": "✍️",
+      "tags": ["Copywriting", "Artigos", "Anúncios"],
+      "nota": 9.2,
+      "preco_tier": 2,
+      "resumo": "Cobre tudo que o Copy.ai faz: anúncios, e-mails, posts e artigos longos. Tem plano gratuito generoso e escreve bem em português. É a alternativa mais completa para quem migra do Copy.ai.",
+      "ideal": "Quem quer um substituto direto ao Copy.ai com mais recursos e preço menor.",
+      "preco": "Plano grátis + pago a partir de ~US$16/mês",
+      "url": "https://writesonic.com",
+      "afiliado": true,
+      "pros": ["Substituto direto ao Copy.ai", "Plano grátis real", "Melhor para SEO", "Preço acessível"],
+      "cons": ["Interface pode sobrecarregar iniciantes", "Textos longos exigem edição"]
+    },
+    {
+      "nome": "Rytr",
+      "emoji": "💡",
+      "tags": ["Simples", "Barato"],
+      "nota": 7.8,
+      "preco_tier": 1,
+      "resumo": "Interface minimalista, mais de 40 tipos de conteúdo, plano grátis com 10.000 caracteres/mês. Ótimo para quem só quer textos curtos sem complicação.",
+      "ideal": "Freelancers e pequenos negócios que precisam de copy rápido sem gastar muito.",
+      "preco": "Plano grátis + pago a partir de US$9/mês",
+      "url": "https://rytr.me",
+      "afiliado": false,
+      "pros": ["O mais barato", "Simples de usar", "40+ tipos de conteúdo"],
+      "cons": ["Qualidade inferior", "Sem artigos longos", "Português mediano"]
+    },
+    {
+      "nome": "Claude",
+      "emoji": "🤖",
+      "tags": ["Qualidade", "Contexto longo"],
+      "nota": 9.0,
+      "preco_tier": 2,
+      "resumo": "Escreve textos persuasivos e naturais com instruções livres — sem templates fixos. Ideal para copy que precisa de tom específico, adaptações e refinamentos.",
+      "ideal": "Quem quer controle total sobre o tom e estilo, sem depender de templates prontos.",
+      "preco": "Plano grátis + pago a partir de ~US$20/mês",
+      "url": "https://claude.ai",
+      "afiliado": false,
+      "pros": ["Melhor qualidade de escrita", "Tom totalmente personalizável", "Português excelente"],
+      "cons": ["Sem templates prontos", "Exige saber criar bons prompts"]
+    },
+    {
+      "nome": "Jasper AI",
+      "emoji": "🏢",
+      "tags": ["Equipes", "Marketing"],
+      "nota": 8.0,
+      "preco_tier": 4,
+      "resumo": "Plataforma robusta voltada para times de marketing com brand voice, campanhas e integrações. Mais caro, mas para empresas que produzem volume alto de conteúdo faz sentido.",
+      "ideal": "Times de marketing que precisam de consistência de marca em escala.",
+      "preco": "A partir de US$49/mês",
+      "url": "https://www.jasper.ai",
+      "afiliado": false,
+      "pros": ["Brand voice consistente", "Ideal para equipes", "Integrações robustas"],
+      "cons": ["Muito caro", "Sem plano grátis", "Excessivo para uso solo"]
+    },
+    {
+      "nome": "ChatGPT (GPT-4o)",
+      "emoji": "💬",
+      "tags": ["Versátil", "Sem templates"],
+      "nota": 8.7,
+      "preco_tier": 2,
+      "resumo": "Com os prompts certos, o GPT-4o gera copy de alta qualidade para qualquer formato. Flexível mas exige que você saiba escrever bons prompts.",
+      "ideal": "Quem já tem habilidade com prompts e quer uma ferramenta de uso geral.",
+      "preco": "Plano grátis + pago a partir de US$20/mês",
+      "url": "https://chat.openai.com",
+      "afiliado": false,
+      "pros": ["Muito versátil", "Ampla comunidade e tutoriais", "Boa qualidade geral"],
+      "cons": ["Sem templates de marketing", "Requer prompts bem estruturados"]
+    }
+  ],
+  "veredito": "Para a maioria das pessoas que estão saindo do Copy.ai, o Writesonic é a troca mais natural: cobre os mesmos casos de uso, custa menos e tem plano grátis real. Se você quer só copy curto e barato, o Rytr resolve. E se precisa de qualidade máxima com controle total do tom, Claude ou ChatGPT entregam mais — mas exigem saber usar prompts.",
+  "faq": [
+    {
+      "p": "Existe alternativa gratuita ao Copy.ai?",
+      "r": "Sim. O Writesonic tem plano grátis com créditos mensais. O Rytr também oferece 10.000 caracteres gratuitos por mês sem precisar de cartão de crédito."
+    },
+    {
+      "p": "Qual a melhor alternativa ao Copy.ai para copywriting em português?",
+      "r": "O Writesonic escreve bem em português e cobre anúncios, e-mails e artigos. Para textos mais elaborados e com tom personalizado, Claude tende a entregar qualidade superior."
+    },
+    {
+      "p": "O Copy.ai ainda tem plano gratuito em 2026?",
+      "r": "O plano gratuito do Copy.ai foi bastante reduzido. Ferramentas como Writesonic e Rytr oferecem planos gratuitos mais generosos atualmente."
+    },
+    {
+      "p": "Qual alternativa ao Copy.ai é melhor para anúncios no Google e Meta?",
+      "r": "O Writesonic tem templates específicos para Google Ads, Facebook Ads e Instagram, facilitando a criação de variações de anúncio em escala."
+    }
+  ]
+}

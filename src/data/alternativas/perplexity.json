@@ -1,0 +1,113 @@
+{
+  "slug": "perplexity",
+  "alvo": "Perplexity AI",
+  "titulo": "6 Melhores Alternativas ao Perplexity AI em 2026",
+  "descricao": "Procurando alternativas ao Perplexity AI? Veja os melhores buscadores com IA de 2026 — gratuitos, precisos e com fontes citadas, incluindo opções em português.",
+  "intro": "O Perplexity AI reinventou a busca ao combinar respostas de IA com citações de fontes reais. Mas existem alternativas igualmente boas — ou melhores para casos específicos — e muitas são completamente gratuitas. Se você quer pesquisa com IA sem pagar o Perplexity Pro, estas são as opções que valem a pena testar em 2026.",
+  "criterio": "Avaliamos qualidade das respostas, precisão das citações, velocidade, custo e qualidade em buscas em português. Os preços mudam — confirme sempre no site oficial.",
+  "tools": [
+    {
+      "nome": "Phind",
+      "emoji": "🔎",
+      "tags": ["Desenvolvedores", "Código", "Grátis"],
+      "nota": 9.0,
+      "preco_tier": 1,
+      "resumo": "A melhor alternativa ao Perplexity para desenvolvedores: especializado em programação e tecnologia, entrega respostas técnicas precisas com código e fontes. Completamente gratuito.",
+      "ideal": "Desenvolvedores e programadores que pesquisam documentação, erros e soluções técnicas.",
+      "preco": "Grátis + plano Pro a partir de ~US$20/mês",
+      "url": "https://www.phind.com",
+      "afiliado": false,
+      "pros": ["Especializado em código e tecnologia", "Completamente gratuito", "Respostas precisas com exemplos de código", "Busca em documentações técnicas"],
+      "cons": ["Menos útil para temas não-técnicos", "Interface mais simples", "Foco restrito ao universo tech"]
+    },
+    {
+      "nome": "Microsoft Copilot",
+      "emoji": "🪟",
+      "tags": ["Grátis", "Web Search", "Bing"],
+      "nota": 8.3,
+      "preco_tier": 1,
+      "resumo": "Grátis e integrado ao Bing, o Microsoft Copilot busca na web em tempo real e cita fontes como o Perplexity. Disponível sem cadastro e com bom suporte ao português.",
+      "ideal": "Quem quer busca com IA gratuita e integrada ao ecossistema Microsoft/Windows.",
+      "preco": "Grátis (sem cadastro necessário)",
+      "url": "https://copilot.microsoft.com",
+      "afiliado": false,
+      "pros": ["Completamente gratuito", "Sem necessidade de cadastro", "Cita fontes com links", "Bom suporte ao português"],
+      "cons": ["Qualidade de resposta inferior ao Perplexity Pro", "Às vezes inconsistente", "Resultado influenciado pelo Bing"]
+    },
+    {
+      "nome": "ChatGPT (Search)",
+      "emoji": "💬",
+      "tags": ["Busca na web", "Mais popular", "Versatilidade"],
+      "nota": 8.7,
+      "preco_tier": 2,
+      "resumo": "O ChatGPT com acesso à web combina a melhor IA de linguagem com busca em tempo real. Mais versátil que o Perplexity — não apenas busca, mas responde, analisa e escreve a partir do que encontra.",
+      "ideal": "Quem quer o melhor dos dois mundos: IA conversacional com acesso a informações atuais.",
+      "preco": "Grátis (limitado) + ChatGPT Plus a partir de ~US$20/mês",
+      "url": "https://chatgpt.com",
+      "afiliado": false,
+      "pros": ["Melhor IA conversacional do mercado", "Busca na web integrada", "Extremamente versátil", "Ótimo em português"],
+      "cons": ["Busca web limitada no plano gratuito", "Nem sempre cita fontes com links", "Mais caro que Perplexity Pro"]
+    },
+    {
+      "nome": "Google Gemini",
+      "emoji": "🔵",
+      "tags": ["Google", "Fontes confiáveis", "Grátis"],
+      "nota": 8.2,
+      "preco_tier": 1,
+      "resumo": "Com acesso ao índice do Google, o Gemini traz informações atuais e confiáveis. Ideal para temas em que a qualidade das fontes (notícias, sites verificados) importa mais que a velocidade.",
+      "ideal": "Usuários Google que querem IA integrada ao ecossistema e fontes confiáveis.",
+      "preco": "Grátis + Gemini Advanced a partir de ~US$20/mês",
+      "url": "https://gemini.google.com",
+      "afiliado": false,
+      "pros": ["Acesso ao índice do Google", "Fontes reconhecidas e confiáveis", "Grátis com bom limite", "Integrado ao Google Workspace"],
+      "cons": ["Respostas às vezes genéricas", "Menos focado em pesquisa que Perplexity", "Citações podem ser imprecisas"]
+    },
+    {
+      "nome": "You.com",
+      "emoji": "🔍",
+      "tags": ["Privacidade", "Grátis", "Customizável"],
+      "nota": 7.8,
+      "preco_tier": 1,
+      "resumo": "Motor de busca com IA que mistura resultados web tradicionais com respostas geradas por IA. Boa privacidade e sem anúncios no modo AI. Interface customizável.",
+      "ideal": "Quem quer uma experiência de busca com IA sem rastreamento de dados.",
+      "preco": "Grátis + plano Pro a partir de ~US$15/mês",
+      "url": "https://you.com",
+      "afiliado": false,
+      "pros": ["Foco em privacidade", "Grátis com boa qualidade", "Mistura busca tradicional e IA", "Sem anúncios no modo IA"],
+      "cons": ["Qualidade inferior ao Perplexity Pro", "Menos preciso em buscas técnicas", "Interface pode ser confusa"]
+    },
+    {
+      "nome": "Claude",
+      "emoji": "🤖",
+      "tags": ["Análise profunda", "Português", "Raciocínio"],
+      "nota": 8.8,
+      "preco_tier": 1,
+      "resumo": "Claude não é um buscador, mas para pesquisa analítica e síntese de conhecimento é excelente — especialmente em português. Sem busca em tempo real no plano grátis, mas raciocina melhor que o Perplexity em temas complexos.",
+      "ideal": "Quem quer análises profundas e sínteses complexas, não apenas respostas rápidas sobre eventos atuais.",
+      "preco": "Grátis + Claude Pro a partir de ~US$20/mês",
+      "url": "https://claude.ai",
+      "afiliado": false,
+      "pros": ["Melhor raciocínio e análise do mercado", "Português excelente", "Respostas mais precisas e nuançadas", "Contexto longo"],
+      "cons": ["Sem acesso à web no plano grátis", "Não cita fontes externas", "Não serve para pesquisa de eventos recentes sem Pro"]
+    }
+  ],
+  "veredito": "Para busca com IA gratuita similar ao Perplexity, o Microsoft Copilot é a opção mais direta — gratuito, sem cadastro e com citações. Para desenvolvedores, o Phind é superior ao Perplexity. Se você quer a melhor experiência conversacional com acesso à web, ChatGPT Plus e Gemini competem diretamente. Para análises profundas sem precisar de informações em tempo real, Claude é a melhor escolha.",
+  "faq": [
+    {
+      "p": "Qual a alternativa gratuita ao Perplexity AI?",
+      "r": "Microsoft Copilot e You.com oferecem busca com IA gratuita com citações de fontes. O Phind é gratuito e excelente para buscas técnicas."
+    },
+    {
+      "p": "Perplexity AI é melhor que o ChatGPT para pesquisa?",
+      "r": "Para busca rápida com fontes citadas, o Perplexity é mais direto. Para análises aprofundadas e conversas longas, o ChatGPT e Claude são superiores."
+    },
+    {
+      "p": "Existe alternativa ao Perplexity em português?",
+      "r": "Microsoft Copilot, Google Gemini e ChatGPT têm ótimo suporte ao português. Todos os listados aceitam perguntas em PT-BR."
+    },
+    {
+      "p": "Vale a pena pagar o Perplexity Pro?",
+      "r": "Se você usa diariamente para pesquisa profissional, sim. Mas ChatGPT Plus e Gemini Advanced oferecem mais versatilidade pelo mesmo preço."
+    }
+  ]
+}

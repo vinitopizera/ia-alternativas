@@ -1,0 +1,113 @@
+{
+  "slug": "zapier",
+  "alvo": "Zapier",
+  "titulo": "6 Melhores Alternativas ao Zapier em 2026 (Automação Mais Barata)",
+  "descricao": "O Zapier ficou caro para o seu uso? Veja as melhores alternativas de automação de tarefas em 2026, incluindo opções gratuitas e com IA integrada.",
+  "intro": "O Zapier é a referência em automação sem código, mas o preço sobe rápido conforme o número de tarefas cresce — e o plano gratuito é limitado demais para uso real. Em 2026, existem alternativas poderosas, algumas mais baratas e outras com IA ainda mais integrada.",
+  "criterio": "Avaliamos por número de integrações, tarefas incluídas no plano grátis, facilidade de uso, recursos de IA e preço. Preços mudam — confirme no site oficial.",
+  "tools": [
+    {
+      "nome": "Make (ex-Integromat)",
+      "emoji": "⚙️",
+      "tags": ["Visual", "Poderoso", "Mais barato"],
+      "nota": 9.2,
+      "preco_tier": 2,
+      "resumo": "A alternativa mais completa ao Zapier: editor visual com fluxogramas, lógica condicional avançada, loops e transformação de dados. Mais poderoso e muito mais barato, com plano grátis generoso de 1.000 operações/mês.",
+      "ideal": "Quem precisa de automações complexas com lógica avançada e não quer pagar preço de Zapier.",
+      "preco": "Plano grátis (1.000 ops/mês) + pago a partir de US$9/mês",
+      "url": "https://www.make.com",
+      "afiliado": false,
+      "pros": ["Editor visual superior ao Zapier", "1.000 operações grátis/mês", "Muito mais barato", "Lógica condicional avançada"],
+      "cons": ["Curva de aprendizado maior", "Interface pode intimidar iniciantes"]
+    },
+    {
+      "nome": "n8n",
+      "emoji": "🔓",
+      "tags": ["Open source", "Self-hosted", "IA nativa"],
+      "nota": 9.0,
+      "preco_tier": 1,
+      "resumo": "Ferramenta de automação open source que pode rodar no seu próprio servidor — sem limites de tarefas e sem pagar por uso. Tem integração nativa com LLMs (Claude, GPT) para criar automações com IA.",
+      "ideal": "Devs e equipes técnicas que querem automação sem limites e sem custo recorrente.",
+      "preco": "Grátis self-hosted + Cloud a partir de US$20/mês",
+      "url": "https://n8n.io",
+      "afiliado": false,
+      "pros": ["Gratuito rodando no próprio servidor", "Sem limite de tarefas", "IA integrada nativamente", "Open source"],
+      "cons": ["Requer servidor para self-host", "Mais técnico que Zapier"]
+    },
+    {
+      "nome": "Pipedream",
+      "emoji": "💻",
+      "tags": ["Desenvolvedor", "Código", "Gratuito"],
+      "nota": 8.7,
+      "preco_tier": 1,
+      "resumo": "Plataforma de automação voltada para desenvolvedores, com 10.000 créditos gratuitos por dia e suporte a código JavaScript/Python dentro dos fluxos. Ideal para automações que precisam de lógica customizada.",
+      "ideal": "Desenvolvedores que querem automação com capacidade de escrever código customizado dentro dos fluxos.",
+      "preco": "Plano grátis (10k créditos/dia) + pago a partir de US$29/mês",
+      "url": "https://pipedream.com",
+      "afiliado": false,
+      "pros": ["10.000 créditos grátis por dia", "Suporte a código JS/Python", "API requests ilimitadas no grátis"],
+      "cons": ["Mais técnico que Zapier", "Menos intuitivo para não-devs"]
+    },
+    {
+      "nome": "Activepieces",
+      "emoji": "🧩",
+      "tags": ["Open source", "Visual", "Fácil"],
+      "nota": 8.5,
+      "preco_tier": 1,
+      "resumo": "Alternativa open source ao Zapier com interface visual amigável, similar ao Zapier mas sem os limites de preço. Self-hostado é gratuito; tem cloud com plano grátis de 1.000 tarefas/mês.",
+      "ideal": "Pequenas empresas que querem interface fácil como Zapier mas sem pagar os preços do Zapier.",
+      "preco": "Grátis self-hosted + Cloud grátis até 1.000 tarefas/mês",
+      "url": "https://www.activepieces.com",
+      "afiliado": false,
+      "pros": ["Interface visual simples", "Open source", "1.000 tarefas grátis no cloud", "Gratuito self-hosted"],
+      "cons": ["Menos integrações que Zapier", "Comunidade menor"]
+    },
+    {
+      "nome": "Microsoft Power Automate",
+      "emoji": "🔵",
+      "tags": ["Microsoft 365", "Empresas", "Office"],
+      "nota": 8.3,
+      "preco_tier": 2,
+      "resumo": "Solução de automação da Microsoft, profundamente integrada ao Microsoft 365, Teams, SharePoint e Outlook. Para quem vive no ecossistema Microsoft, é a opção mais natural.",
+      "ideal": "Empresas que usam Microsoft 365 e querem automação integrada ao Office sem nova ferramenta.",
+      "preco": "Incluso no Microsoft 365 + planos avançados a partir de US$15/mês",
+      "url": "https://powerautomate.microsoft.com",
+      "afiliado": false,
+      "pros": ["Integrado ao Microsoft 365", "Grátis para usuários Office", "Ótimo para SharePoint/Teams"],
+      "cons": ["Menos integrações fora do ecossistema Microsoft", "Interface menos intuitiva que Zapier"]
+    },
+    {
+      "nome": "Pabbly Connect",
+      "emoji": "🔗",
+      "tags": ["Sem limite de tarefas", "Pagamento único"],
+      "nota": 8.4,
+      "preco_tier": 2,
+      "resumo": "Diferencial único: cobra por número de conexões, não por tarefa executada — então automações que rodam muito não encarecem. Tem opção de pagamento único vitalício.",
+      "ideal": "Quem tem automações de alto volume e quer custo previsível sem pagar por tarefa.",
+      "preco": "A partir de US$19/mês (tarefas ilimitadas)",
+      "url": "https://www.pabbly.com/connect",
+      "afiliado": false,
+      "pros": ["Tarefas ilimitadas no plano pago", "Pagamento único vitalício disponível", "Custo previsível"],
+      "cons": ["Menos integrações que Zapier", "Interface menos polida"]
+    }
+  ],
+  "veredito": "Para a maioria de quem quer sair do Zapier por preço, Make é a troca mais inteligente — mais poderoso, mais barato e com plano grátis real. Devs deveriam olhar n8n (self-hosted gratuito) ou Pipedream. E quem tem automações de alto volume sem querer pagar por tarefa, Pabbly Connect com pagamento único pode sair mais barato no longo prazo.",
+  "faq": [
+    {
+      "p": "Qual a melhor alternativa gratuita ao Zapier?",
+      "r": "Make tem 1.000 operações gratuitas por mês — suficiente para testar e uso leve. n8n é totalmente gratuito se você tem um servidor para hospedar."
+    },
+    {
+      "p": "O Make é mais poderoso que o Zapier?",
+      "r": "Para automações complexas com lógica condicional, loops e transformação de dados, o Make é superior. Para automações simples de conectar dois apps, os dois são equivalentes."
+    },
+    {
+      "p": "Qual alternativa ao Zapier tem mais integrações?",
+      "r": "O Zapier ainda lidera em número de integrações (6.000+). Make tem ~1.500 e crescendo. Para integrações específicas que o Make não tem, é possível usar via API/webhook."
+    },
+    {
+      "p": "Qual alternativa ao Zapier é melhor para Microsoft 365?",
+      "r": "Microsoft Power Automate é a escolha natural — já está incluso no Microsoft 365 e tem integração profunda com Teams, SharePoint, Outlook e Excel."
+    }
+  ]
+}
